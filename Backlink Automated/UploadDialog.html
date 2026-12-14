@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base target="_top">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4F46E5;
+      --primary-hover: #4338CA;
+      --surface: #ffffff;
+      --background: #f9fafb;
+      --border: #e5e7eb;
+      --text: #111827;
+      --text-secondary: #6b7280;
+      --success: #10B981;
+      --error: #EF4444;
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--background);
+      color: var(--text);
+      margin: 0;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      box-sizing: border-box;
+    }
+    
+    .container {
+      background: var(--surface);
+      border-radius: 12px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      padding: 24px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    p.subtitle {
+      color: var(--text-secondary);
+      font-size: 14px;
+      margin-top: 0;
+      margin-bottom: 24px;
+    }
+    
+    .drop-zone {
+      border: 2px dashed var(--border);
+      border-radius: 8px;
+      padding: 40px 20px;
+      text-align: center;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      background-color: #f8fafc;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .drop-zone:hover {
+      background-color: #f1f5f9;
+    }
+    
+    .drop-zone.dragover {
+      border-color: var(--primary);
+      background-color: #eff6ff;
+    }
+    
+    .drop-zone-icon {
+      font-size: 40px;
+      margin-bottom: 12px;
+      opacity: 0.5;
+    }
+    
+    .drop-zone-text {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .drop-zone-subtext {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+    
+    #file-input {
+      display: none;
+    }
+    
+    .actions {
+      margin-top: 24px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+    
+    button {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 10px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+    }
+    
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+    
+    .btn-secondary:hover {
+      background-color: #f3f4f6;
+    }
+    
+    .btn-primary {
+      background-color: var(--primary);
+      color: white;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    }
+    
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+    }
+    
+    .btn-primary:disabled {
+      background-color: #a5b4fc;
+      cursor: not-allowed;
+    }
+
+    /* Selected files list */
+    #file-list {
+      margin-top: 16px;
+      max-height: 100px;
+      overflow-y: auto;
+      font-size: 13px;
+      color: var(--text-secondary);
+      text-align: left;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 0 20px;
+    }
+
+    .file-item {
+      padding: 4px 8px;
+      background: #e2e8f0;
+      color: #334155;
+      border-radius: 4px;
+      margin-bottom: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-align: center;
+    }
+
+    /* Loading overlay */
+    .overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255,255,255,0.9);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 10;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      border-radius: 12px;
+    }
+    
+    .overlay.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .spinner {
+      width: 40px;
+      height: 40px;
+      border: 3px solid #e5e7eb;
+      border-top-color: var(--primary);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin-bottom: 16px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .status-text {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    /* Results */
+    #result-view {
+      display: none;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .result-stat {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .result-stat:last-child {
+      border-bottom: none;
+    }
+
+    .result-stat span:last-child {
+      font-weight: 600;
+    }
+
+    .invalid-list {
+      margin-top: 16px;
+      padding: 12px;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #991b1b;
+      max-height: 120px;
+      overflow-y: auto;
+    }
+
+    .upload-options {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .upload-options label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .upload-options input[type="radio"] {
+      cursor: pointer;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container" id="main-container">
+    <div id="upload-view" style="display: flex; flex-direction: column; height: 100%;">
+      <h2>Upload CSV Files</h2>
+      <p class="subtitle">Combine multiple CSV files into "One Link Domain"</p>
+      
+      <div class="drop-zone" id="drop-zone">
+        <div class="drop-zone-icon">📄</div>
+        <div class="drop-zone-text">Click or drag CSV files here</div>
+        <div class="drop-zone-subtext">Supported format: .csv</div>
+        <input type="file" id="file-input" multiple accept=".csv" />
+        <div id="file-list"></div>
+      </div>
+      
+      <div class="upload-options">
+        <label><input type="radio" name="uploadMode" value="overwrite" checked> Clear all existing data before importing</label>
+        <label><input type="radio" name="uploadMode" value="append"> Add to existing data</label>
+      </div>
+      
+      <div class="actions">
+        <button class="btn-secondary" onclick="google.script.host.close()">Cancel</button>
+        <button class="btn-primary" id="upload-btn" disabled>Process Files</button>
+      </div>
+    </div>
+
+    <div id="result-view">
+      <h2>Import Completed</h2>
+      <p class="subtitle">Data has been combined into the sheet: <strong>"One Link Domain"</strong></p>
+      
+      <div style="flex-grow: 1; overflow-y: auto;">
+        <div class="result-stat">
+          <span>Files Uploaded</span>
+          <span id="res-total">0</span>
+        </div>
+        <div class="result-stat" style="color: var(--success);">
+          <span>Valid Files</span>
+          <span id="res-valid">0</span>
+        </div>
+        <div class="result-stat" id="res-invalid-container" style="color: var(--error);">
+          <span>Invalid Files</span>
+          <span id="res-invalid">0</span>
+        </div>
+        <div class="result-stat" style="font-weight: 600; font-size: 16px; margin-top: 8px;">
+          <span>Total Rows Imported</span>
+          <span id="res-rows">0</span>
+        </div>
+
+        <div class="invalid-list" id="invalid-files-list" style="display: none;">
+          <div style="font-weight: 600; margin-bottom: 4px;">Skipped files:</div>
+          <div id="invalid-files-content"></div>
+        </div>
+      </div>
+      
+      <div class="actions">
+        <button class="btn-primary" onclick="google.script.host.close()">Close</button>
+      </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="overlay" id="loading-overlay">
+      <div class="spinner"></div>
+      <div class="status-text">Processing files...</div>
+    </div>
+  </div>
+
+  <script>
+    const dropZone = document.getElementById('drop-zone');
+    const fileInput = document.getElementById('file-input');
+    const uploadBtn = document.getElementById('upload-btn');
+    const fileList = document.getElementById('file-list');
+    
+    let selectedFiles = [];
+
+    // Drag and drop events
+    ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+      dropZone.addEventListener(eventName, preventDefaults, false);
+    });
+
+    function preventDefaults(e) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+
+    ['dragenter', 'dragover'].forEach(eventName => {
+      dropZone.addEventListener(eventName, () => {
+        dropZone.classList.add('dragover');
+      }, false);
+    });
+
+    ['dragleave', 'drop'].forEach(eventName => {
+      dropZone.addEventListener(eventName, () => {
+        dropZone.classList.remove('dragover');
+      }, false);
+    });
+
+    dropZone.addEventListener('drop', (e) => {
+      const dt = e.dataTransfer;
+      const files = dt.files;
+      handleFiles(files);
+    });
+
+    dropZone.addEventListener('click', (e) => {
+      // Prevent triggering click if they click the file list
+      if(e.target.closest('#file-list')) return;
+      fileInput.click();
+    });
+
+    fileInput.addEventListener('change', function() {
+      handleFiles(this.files);
+    });
+
+    function handleFiles(files) {
+      selectedFiles = Array.from(files).filter(f => f.name.toLowerCase().endsWith('.csv'));
+      
+      fileList.innerHTML = '';
+      if (selectedFiles.length > 0) {
+        uploadBtn.disabled = false;
+        uploadBtn.textContent = `Process ${selectedFiles.length} File${selectedFiles.length > 1 ? 's' : ''}`;
+        
+        // Only show up to 3 filenames, then "and X more"
+        const displayLimit = 3;
+        selectedFiles.slice(0, displayLimit).forEach(file => {
+          const div = document.createElement('div');
+          div.className = 'file-item';
+          div.textContent = file.name;
+          fileList.appendChild(div);
+        });
+        
+        if (selectedFiles.length > displayLimit) {
+          const div = document.createElement('div');
+          div.className = 'file-item';
+          div.textContent = `...and ${selectedFiles.length - displayLimit} more files`;
+          fileList.appendChild(div);
+        }
+      } else {
+        uploadBtn.disabled = true;
+        uploadBtn.textContent = 'Process Files';
+        fileList.innerHTML = '<div class="file-item" style="color: var(--error); background: #fef2f2;">Please select valid .csv files.</div>';
+      }
+    }
+
+    uploadBtn.addEventListener('click', async () => {
+      if (selectedFiles.length === 0) return;
+      
+      document.getElementById('loading-overlay').classList.add('active');
+      
+      const BATCH_SIZE = 10;
+      let currentIndex = 0;
+      
+      // Global stats tracker for all batches
+      let globalStats = {
+        filesUploaded: 0,
+        validFiles: 0,
+        invalidFilesCount: 0,
+        invalidFileNames: [],
+        totalRowsImported: 0
+      };
+
+      async function processNextBatch() {
+        const batch = selectedFiles.slice(currentIndex, currentIndex + BATCH_SIZE);
+        
+        if (batch.length === 0) {
+          // All files processed, now finalize
+          document.querySelector('.status-text').textContent = "Finalizing data and creating sheets... (This might take a while)";
+          google.script.run
+            .withSuccessHandler((finalRes) => {
+               // Update UI with final stats
+               onSuccess(globalStats);
+            })
+            .withFailureHandler(onFailure)
+            .finalizeUploads();
+          return;
+        }
+
+        const endIdx = Math.min(currentIndex + BATCH_SIZE, selectedFiles.length);
+        document.querySelector('.status-text').textContent = `Processing files ${currentIndex + 1} to ${endIdx} of ${selectedFiles.length}...`;
+
+        const filesData = [];
+        for (const file of batch) {
+          try {
+            const text = await readFileAsync(file);
+            filesData.push({
+              filename: file.name,
+              content: text
+            });
+          } catch (e) {
+            console.error("Failed to read file", file.name, e);
+            globalStats.invalidFilesCount++;
+            globalStats.invalidFileNames.push(file.name + " (Read Error)");
+          }
+        }
+
+        const uploadModeElement = document.querySelector('input[name="uploadMode"]:checked');
+        const uploadMode = uploadModeElement ? uploadModeElement.value : 'overwrite';
+        const shouldClearSheet = (uploadMode === 'overwrite') && (currentIndex === 0);
+
+        google.script.run
+          .withSuccessHandler((res) => {
+             // Accumulate stats
+             globalStats.filesUploaded += res.filesUploaded;
+             globalStats.validFiles += res.validFiles;
+             globalStats.invalidFilesCount += res.invalidFilesCount;
+             if (res.invalidFileNames && res.invalidFileNames.length > 0) {
+               globalStats.invalidFileNames = globalStats.invalidFileNames.concat(res.invalidFileNames);
+             }
+             globalStats.totalRowsImported += res.totalRowsImported;
+             
+             // Move to next batch
+             currentIndex += BATCH_SIZE;
+             processNextBatch();
+          })
+          .withFailureHandler(onFailure)
+          .processBatch(filesData, shouldClearSheet);
+      }
+
+      // Start processing
+      processNextBatch();
+    });
+    
+    function readFileAsync(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = (e) => resolve(e.target.result);
+        reader.onerror = (e) => reject(e);
+        reader.readAsText(file);
+      });
+    }
+
+    function onSuccess(response) {
+      document.getElementById('loading-overlay').classList.remove('active');
+      
+      // Update UI with results
+      document.getElementById('upload-view').style.display = 'none';
+      document.getElementById('result-view').style.display = 'flex';
+      
+      document.getElementById('res-total').textContent = response.filesUploaded;
+      document.getElementById('res-valid').textContent = response.validFiles;
+      document.getElementById('res-invalid').textContent = response.invalidFilesCount;
+      document.getElementById('res-rows').textContent = response.totalRowsImported;
+      
+      if (response.invalidFilesCount > 0) {
+        document.getElementById('invalid-files-list').style.display = 'block';
+        document.getElementById('invalid-files-content').innerHTML = response.invalidFileNames.join('<br>');
+      } else {
+        document.getElementById('res-invalid-container').style.display = 'none';
+      }
+    }
+
+    function onFailure(error) {
+      document.getElementById('loading-overlay').classList.remove('active');
+      alert("An error occurred: " + error.message);
+    }
+  </script>
+</body>
+</html>

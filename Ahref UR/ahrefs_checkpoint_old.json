@@ -1,0 +1,1467 @@
+{
+    "https://www.hoabl.com/": {
+        "ur": "8",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:30:29"
+    },
+    "https://www.hoabl.com/about-us": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:30:38"
+    },
+    "https://www.hoabl.com/blogs": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:30:48"
+    },
+    "https://www.hoabl.com/partner-with-us": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:30:57"
+    },
+    "https://www.hoabl.com/contact-us": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:31:06"
+    },
+    "https://www.hoabl.com/cookie-policy": {
+        "ur": "4",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:31:16"
+    },
+    "https://www.hoabl.com/faqs": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:31:25"
+    },
+    "https://www.hoabl.com/governance": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:31:34"
+    },
+    "https://www.hoabl.com/grievance-redressal": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:31:43"
+    },
+    "https://www.hoabl.com/life-at-hoabl": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:31:52"
+    },
+    "https://www.hoabl.com/news-and-media": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:32:01"
+    },
+    "https://www.hoabl.com/privacy-policy": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:32:11"
+    },
+    "https://www.hoabl.com/legal-documents": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:32:20"
+    },
+    "https://www.hoabl.com/projects": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:32:30"
+    },
+    "https://www.hoabl.com/sustainability-and-Impact": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:32:40"
+    },
+    "https://www.hoabl.com/terms-and-conditions": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:32:49"
+    },
+    "https://www.hoabl.com/decoding-land": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:32:59"
+    },
+    "https://www.hoabl.com/projects/aero-estate": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:33:09"
+    },
+    "https://www.hoabl.com/projects/ayodhya-the-sarayu": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:33:19"
+    },
+    "https://www.hoabl.com/projects/cape-of-bliss": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:33:29"
+    },
+    "https://www.hoabl.com/projects/chateau-de-alibaug": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:33:38"
+    },
+    "https://www.hoabl.com/projects/codename-goa": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:33:48"
+    },
+    "https://www.hoabl.com/projects/codename-golden-triangle-mumbai": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:33:58"
+    },
+    "https://www.hoabl.com/projects/codename-nagpur-marina": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:34:08"
+    },
+    "https://www.hoabl.com/projects/codename-nagpur-now": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:34:18"
+    },
+    "https://www.hoabl.com/projects/gog-villas": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:34:27"
+    },
+    "https://www.hoabl.com/projects/golden-gateway-mumbai": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:34:37"
+    },
+    "https://www.hoabl.com/projects/gulf-of-goa": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:34:47"
+    },
+    "https://www.hoabl.com/projects/gulf-of-goa-villas": {
+        "ur": "5",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:34:56"
+    },
+    "https://www.hoabl.com/projects/imperial-goa": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:35:06"
+    },
+    "https://www.hoabl.com/projects/isle-of-anjarle": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:35:15"
+    },
+    "https://www.hoabl.com/projects/isle-of-bliss": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:35:25"
+    },
+    "https://www.hoabl.com/projects/miros-riviera-resort-villa": {
+        "ur": "6",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:35:35"
+    },
+    "https://www.hoabl.com/projects/mission-blue-zone": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:35:44"
+    },
+    "https://www.hoabl.com/projects/navratna-at-vrindavan-global": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:35:53"
+    },
+    "https://www.hoabl.com/projects/one-goa-the-syphony": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:36:03"
+    },
+    "https://www.hoabl.com/projects/sol-de-alibaug": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:36:13"
+    },
+    "https://www.hoabl.com/projects/the-elements-celebration-land-foothills-of-matheran": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:36:23"
+    },
+    "https://www.hoabl.com/projects/the-raas-villas": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:36:33"
+    },
+    "https://www.hoabl.com/projects/tomorrowland": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:36:43"
+    },
+    "https://www.hoabl.com/property/bicholim": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:36:52"
+    },
+    "https://www.hoabl.com/property/neral": {
+        "ur": "4",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:37:02"
+    },
+    "https://www.hoabl.com/property/navi-mumbai-airport": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:37:11"
+    },
+    "https://www.hoabl.com/property/goa-villa": {
+        "ur": "4",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:37:21"
+    },
+    "https://www.hoabl.com/property/goa": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:37:31"
+    },
+    "https://www.hoabl.com/property/dapoli": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:37:41"
+    },
+    "https://www.hoabl.com/property/vrindavan": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:37:51"
+    },
+    "https://www.hoabl.com/property/konkan": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:38:01"
+    },
+    "https://www.hoabl.com/property/matheran": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:38:11"
+    },
+    "https://www.hoabl.com/property/alibaug": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:38:22"
+    },
+    "https://www.hoabl.com/property/ayodhya": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:38:53"
+    },
+    "https://www.hoabl.com/property/anjarle": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:39:02"
+    },
+    "https://www.hoabl.com/property/khopoli": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:39:11"
+    },
+    "https://www.hoabl.com/property/mumbai": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:39:20"
+    },
+    "https://www.hoabl.com/property/nagpur": {
+        "ur": "7",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:39:29"
+    },
+    "https://www.hoabl.com/property/vrindavan-villa": {
+        "ur": "4",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:39:38"
+    },
+    "https://www.hoabl.com/property/ready-to-move-in-property": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:39:47"
+    },
+    "https://www.hoabl.com/property/rera-approved-projects": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:39:57"
+    },
+    "https://www.hoabl.com/property/residential-land-and-plots": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:40:06"
+    },
+    "https://www.hoabl.com/property/residential-property": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:40:15"
+    },
+    "https://www.hoabl.com/property/under-construction-property": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:40:24"
+    },
+    "https://www.hoabl.com/blogs/alibaug-places-to-stay-why-owning-now-beats-booking": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:40:34"
+    },
+    "https://www.hoabl.com/blogs/alibaug-to-mumbai-route-how-connectivity-is-influencing-real-estate": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:40:44"
+    },
+    "https://www.hoabl.com/blogs/alibaug-tourist-places-how-footfall-drives-rental-yield-and-value": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:40:53"
+    },
+    "https://www.hoabl.com/blogs/ayodhya-real-estate-growth-2020-present": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:41:03"
+    },
+    "https://www.hoabl.com/blogs/ayodhya-pilgrimage-economy-real-estate": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:41:12"
+    },
+    "https://www.hoabl.com/blogs/ayodhya-city-2-0-how-it-affects-land-investment": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:41:23"
+    },
+    "https://www.hoabl.com/blogs/ayodhya-plot-rate-explained-how-to-choose-the-right-plot-in-ayodhya": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:41:32"
+    },
+    "https://www.hoabl.com/blogs/ayodhya-real-estate-boom-plots": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:41:42"
+    },
+    "https://www.hoabl.com/blogs/best-long-term-investment-plans-for-hni-investment-in-india": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:41:51"
+    },
+    "https://www.hoabl.com/blogs/best-place-for-farmhouse-near-mumbai-why-khopoli-wins-in-2026": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:42:01"
+    },
+    "https://www.hoabl.com/blogs/best-place-to-buy-property-in-goa": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:42:11"
+    },
+    "https://www.hoabl.com/blogs/best-places-to-visit-in-ayodhya-a-1-day-investor-itinerary": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:42:20"
+    },
+    "https://www.hoabl.com/blogs/best-places-to-visit-in-nagpur-with-strong-residential-appeal": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:42:30"
+    },
+    "https://www.hoabl.com/blogs/best-tips-to-invest-in-land-in-india": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:42:41"
+    },
+    "https://www.hoabl.com/blogs/beyond-the-city-how-the-khopoli-to-mumbai-corridor-is-shaping-second-homes": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:42:50"
+    },
+    "https://www.hoabl.com/blogs/beyond-the-congestion-plots-in-khopoli-and-the-story-of-mumbai-s-expansion": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:43:01"
+    },
+    "https://www.hoabl.com/blogs/buy-a-plot-in-nagpur-how-the-samruddhi-expressway-is-changing-everything": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:43:11"
+    },
+    "https://www.hoabl.com/blogs/buying-plot-in-neral": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:43:21"
+    },
+    "https://www.hoabl.com/blogs/buying-land-in-spiritual-cities-is-more-than-just-an-investment-in-property": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:43:30"
+    },
+    "https://www.hoabl.com/blogs/buying-land-in-your-30s-could-be-your-key-to-financial-independence": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:43:40"
+    },
+    "https://www.hoabl.com/blogs/buying-plots-in-khopoli-here-s-how-to-secure-clear-titles-and-long-term-value": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:43:50"
+    },
+    "https://www.hoabl.com/blogs/can-nris-buy-land-in-goa": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:44:00"
+    },
+    "https://www.hoabl.com/blogs/challenges-of-land-ownership-transparency": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:44:09"
+    },
+    "https://www.hoabl.com/blogs/decoding-preferences-what-kind-of-land-do-investors-want-today": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:44:19"
+    },
+    "https://www.hoabl.com/blogs/delhi-ncr-to-vrindavan-plot-buyers": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:44:29"
+    },
+    "https://www.hoabl.com/blogs/fd-vs-mutual-fund-vs-coastal-land-investment-which-investment-is-best": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:44:39"
+    },
+    "https://www.hoabl.com/blogs/goa-beachfront-india-s-best-long-term-investment-opportunity": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:44:49"
+    },
+    "https://www.hoabl.com/blogs/holiday-home-as-passive-income-stream-how-to-make-land-pay": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:44:59"
+    },
+    "https://www.hoabl.com/blogs/ayodhya-temple-tourism-property-demand": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:45:09"
+    },
+    "https://www.hoabl.com/blogs/how-famous-temples-in-vrindavan-shape-property-demand": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:45:19"
+    },
+    "https://www.hoabl.com/blogs/how-growing-infrastructure-is-pushing-land-prices-in-tier-2-cities": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:45:29"
+    },
+    "https://www.hoabl.com/blogs/how-infrastructure-development-is-boosting-land-demand-in-india": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:45:38"
+    },
+    "https://www.hoabl.com/blogs/how-infrastructure-timelines-impact-land-valuation": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:45:48"
+    },
+    "https://www.hoabl.com/blogs/how-popular-places-to-visit-in-nagpur-influence-property-demand": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:45:58"
+    },
+    "https://www.hoabl.com/blogs/how-to-find-the-best-plots-in-nagpur-city-the-investor-s-guide": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:46:08"
+    },
+    "https://www.hoabl.com/blogs/how-to-invest-in-real-estate-best-places-to-buy-land-for-sale-in-india": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:46:18"
+    },
+    "https://www.hoabl.com/blogs/how-to-invest-in-real-estate-in-vrindavan-by-understanding-visitor-flows": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:46:29"
+    },
+    "https://www.hoabl.com/blogs/how-to-pick-a-land-parcel-that-gives-high-returns": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:46:39"
+    },
+    "https://www.hoabl.com/blogs/how-to-spot-land-investment-opportunities-before-land-valuation-spikes": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:46:50"
+    },
+    "https://www.hoabl.com/blogs/how-urban-development-can-coexist-with-environmental-sustainability": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:47:01"
+    },
+    "https://www.hoabl.com/blogs/how-urbanization-is-the-driver-for-land-value": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:47:13"
+    },
+    "https://www.hoabl.com/blogs/how-vrindavan-property-laws-are-changing-the-game-for-plot-buyers": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:47:23"
+    },
+    "https://www.hoabl.com/blogs/how-vrindavan-tourist-places-shape-real-estate-opportunities": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:47:32"
+    },
+    "https://www.hoabl.com/blogs/how-weekend-economy-trends-are-boosting-plots-prices-in-khopoli": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:47:42"
+    },
+    "https://www.hoabl.com/blogs/how-year-round-tourism-fuels-the-vrindavan-real-estate-market": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:47:51"
+    },
+    "https://www.hoabl.com/blogs/india-s-best-beaches-for-property-investment-in-2026": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:48:00"
+    },
+    "https://www.hoabl.com/blogs/investing-in-certain-land-has-more-spiritual-value-than-commercial": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:48:09"
+    },
+    "https://www.hoabl.com/blogs/bicholim-goa-land-investment": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:48:18"
+    },
+    "https://www.hoabl.com/blogs/is-buying-land-in-a-tourism-place-a-smart-real-estate-investment": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:48:28"
+    },
+    "https://www.hoabl.com/blogs/is-buying-property-in-goa-worth-it": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:48:37"
+    },
+    "https://www.hoabl.com/blogs/is-shimla-the-best-hill-station-to-buy-property-in-2025": {
+        "ur": "4",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:48:46"
+    },
+    "https://www.hoabl.com/blogs/land-classification-guide-that-can-help-you-make-the-right-land-investment-1": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:48:55"
+    },
+    "https://www.hoabl.com/blogs/land-for-sale-in-india-why-ayodhya-and-vrindavan-real-estate-are-rising": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:49:04"
+    },
+    "https://www.hoabl.com/blogs/land-investment-for-beginners-grow-wealth-while-keeping-liquidity": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:49:13"
+    },
+    "https://www.hoabl.com/blogs/land-investment-opportunities-in-khopoli-the-new-frontier-for-resorts-and-holiday-homes": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:49:23"
+    },
+    "https://www.hoabl.com/blogs/land-investment-secrets-no-one-told-you-about": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:49:33"
+    },
+    "https://www.hoabl.com/blogs/land-registry-explained-the-step-that-truly-protects-your-investment": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:49:43"
+    },
+    "https://www.hoabl.com/blogs/land-tax-in-india-what-nri-and-hni-must-know": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:49:52"
+    },
+    "https://www.hoabl.com/blogs/land-valuation-explained-securing-long-term-investment-value": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:50:01"
+    },
+    "https://www.hoabl.com/blogs/land-villa-apartment-in-goa": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 10:50:11"
+    },
+    "https://www.hoabl.com/blogs/land-vs-gold": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:36:31"
+    },
+    "https://www.hoabl.com/blogs/land-vs-property-which-is-a-better-investment-option": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:37:08"
+    },
+    "https://www.hoabl.com/blogs/make-your-land-investment-a-wealth-building-tool-with-these-steps": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:39:06"
+    },
+    "https://www.hoabl.com/blogs/merge-legacy-with-growth-why-a-plot-in-ayodhya-is-your-next-big-investment": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:39:12"
+    },
+    "https://www.hoabl.com/blogs/mopa-effect-why-now-is-the-best-time-to-invest-in-goa-real-estate": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:39:19"
+    },
+    "https://www.hoabl.com/blogs/moving-beyond-goa-7-hidden-coastal-gems-investors-should-buy-now": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:39:25"
+    },
+    "https://www.hoabl.com/blogs/mumbai-to-goa-in-6-hours": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:39:31"
+    },
+    "https://www.hoabl.com/blogs/mumbai-to-matheran-weekend-homes-neral": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:39:37"
+    },
+    "https://www.hoabl.com/blogs/nagpur-plot-boom-a-tale-of-india-s-tier-ii-transformation": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:39:44"
+    },
+    "https://www.hoabl.com/blogs/not-all-tourist-spots-are-equal-how-to-choose-the-right-destination-for-a-good-land-investment": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:39:50"
+    },
+    "https://www.hoabl.com/blogs/nri-investment-guide-asset-selection-strategies-for-financial-stability": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:39:56"
+    },
+    "https://www.hoabl.com/blogs/nri-investment-in-india-why-ayodhya-plots-are-surging-in-demand": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:40:03"
+    },
+    "https://www.hoabl.com/blogs/one-time-investment-plan-can-one-decision-create-long-term-wealth": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:40:09"
+    },
+    "https://www.hoabl.com/blogs/owning-a-piece-of-paradise-how-goa-real-estate-is-redefining-second-home-living": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:40:15"
+    },
+    "https://www.hoabl.com/blogs/places-like-goa-in-india-discover-the-next-coastal-investment-frontier": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:40:22"
+    },
+    "https://www.hoabl.com/blogs/places-to-stay-in-ayodhya-what-hospitality-reveals-about-real-estate-1": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:40:28"
+    },
+    "https://www.hoabl.com/blogs/plots-for-sale-in-goa-buy-before-the-next-repricing-wave": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:40:34"
+    },
+    "https://www.hoabl.com/blogs/property-for-sale-in-goa-a-strategic-path-to-long-term-wealth-creation": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:40:48"
+    },
+    "https://www.hoabl.com/blogs/property-in-nagpur-why-plot-rates-signal-business-growth": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:40:54"
+    },
+    "https://www.hoabl.com/blogs/real-estate-in-nagpur-explained-mihan-jobs-and-the-new-investment-corridors": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:41:00"
+    },
+    "https://www.hoabl.com/blogs/reasons-why-alibaug-is-the-best-place-to-buy-land-in-india": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:41:07"
+    },
+    "https://www.hoabl.com/blogs/rise-of-anjarle-the-next-big-shift-among-popular-beaches-in-india": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:41:13"
+    },
+    "https://www.hoabl.com/blogs/rising-profile-of-land-in-cultural-towns-making-the-right-real-estate-investment": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:41:19"
+    },
+    "https://www.hoabl.com/blogs/safe-investment-begins-with-land-what-makes-it-recession-proof": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:41:25"
+    },
+    "https://www.hoabl.com/blogs/safe-investments-with-high-returns-in-india-land-buying-checklist": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:41:31"
+    },
+    "https://www.hoabl.com/blogs/smart-buyer-s-guide-understanding-layout-design-beyond-plots-for-sale-listings": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:41:37"
+    },
+    "https://www.hoabl.com/blogs/state-by-state-guide-land-laws-that-you-need-to-know": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:41:44"
+    },
+    "https://www.hoabl.com/blogs/the-10-year-face-off-why-land-investment-edges-over-apartments": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:41:50"
+    },
+    "https://www.hoabl.com/blogs/the-mobility-stack-the-new-rule-for-property-in-nagpur": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:41:56"
+    },
+    "https://www.hoabl.com/blogs/the-new-location-logic-behind-plots-in-vrindavan": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:42:02"
+    },
+    "https://www.hoabl.com/blogs/things-to-do-in-vrindavan-and-why-it-s-driving-real-estate-demand": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:42:09"
+    },
+    "https://www.hoabl.com/blogs/things-to-know-when-you-buy-land-in-your-20s-30s-and-40s": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:42:15"
+    },
+    "https://www.hoabl.com/blogs/buying-plot-near-prem-mandir": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:42:21"
+    },
+    "https://www.hoabl.com/blogs/top-reasons-to-invest-in-a-plot-at-alibaug-in-2025-26": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:42:27"
+    },
+    "https://www.hoabl.com/blogs/tourist-places-near-nagpur-that-offer-strong-future-property-value": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:42:33"
+    },
+    "https://www.hoabl.com/blogs/vrindavan-plots-appreciation-how-prices-have-changed-and-what-s-next-for-investors": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:42:41"
+    },
+    "https://www.hoabl.com/blogs/vrindavan-properties-buyer-comparison": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:42:47"
+    },
+    "https://www.hoabl.com/blogs/what-are-india-s-next-big-land-investment-destinations": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:42:54"
+    },
+    "https://www.hoabl.com/blogs/what-gives-land-its-value-factors-every-buyer-should-understand": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:43:00"
+    },
+    "https://www.hoabl.com/blogs/what-is-land-ceiling-understanding-its-impact-on-high-value-plots": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:43:06"
+    },
+    "https://www.hoabl.com/blogs/what-is-plot-development-and-why-it-s-the-best-investment-today": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:43:19"
+    },
+    "https://www.hoabl.com/blogs/where-is-vrindavan-real-estate-headed-next-why-access-is-the-new-asset": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:43:26"
+    },
+    "https://www.hoabl.com/blogs/where-real-estate-investments-in-khopoli-are-gaining-momentum": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:43:32"
+    },
+    "https://www.hoabl.com/blogs/where-to-buy-land-near-famous-temples-in-india": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:43:38"
+    },
+    "https://www.hoabl.com/blogs/where-to-invest-money-to-get-good-returns-and-outrun-inflation": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:43:59"
+    },
+    "https://www.hoabl.com/blogs/which-investment-is-best-ultra-hni-money-investment-strategy-explained": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:44:05"
+    },
+    "https://www.hoabl.com/blogs/why-anjarle-beach-is-emerging-as-the-next-konkan-coast-real-estate-opportunity": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:44:11"
+    },
+    "https://www.hoabl.com/blogs/why-anjarle-is-the-ultimate-beach-view-point-for-your-second-home": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:44:17"
+    },
+    "https://www.hoabl.com/blogs/why-buy-a-property-in-vrindavan-in-2026": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:44:23"
+    },
+    "https://www.hoabl.com/blogs/why-every-savvy-investor-is-looking-at-property-for-sale-in-goa-right-now": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:44:29"
+    },
+    "https://www.hoabl.com/blogs/why-goa-real-estate-in-2026-is-being-defined-by-emerging-corridors": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:44:36"
+    },
+    "https://www.hoabl.com/blogs/why-khopoli-is-the-best-property-investment-near-mumbai-right-now": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:44:49"
+    },
+    "https://www.hoabl.com/blogs/why-land-beats-an-ayodhya-apartment-for-investment": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:45:00"
+    },
+    "https://www.hoabl.com/blogs/why-land-is-becoming-important-in-portfolio-management-strategies": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:45:06"
+    },
+    "https://www.hoabl.com/blogs/why-leisure-is-driving-plot-development-in-khopoli-s-weekend-economy": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:45:13"
+    },
+    "https://www.hoabl.com/blogs/why-plots-in-alibaug-are-poised-for-coastal-growth": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:45:20"
+    },
+    "https://www.hoabl.com/blogs/why-plots-in-goa-are-now-the-ultimate-luxury-asset": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:45:26"
+    },
+    "https://www.hoabl.com/blogs/why-social-infrastructure-is-key-to-sustainable-land-value": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:45:32"
+    },
+    "https://www.hoabl.com/news-and-media/amitabh-bachchan-buys-2-67-acre-land-parcel-in-ayodhya-from-house-of-abhinandan-lodha": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:45:39"
+    },
+    "https://www.hoabl.com/news-and-media/boman-irani-and-aparshakti-khurana-in-the-latest-land-deal-ad-campaign": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:45:45"
+    },
+    "https://www.hoabl.com/news-and-media/cnbc-tv-18-beyond-the-brick-digital-land-buying-picks-up-a-deep-dive-into-the-process-abhinandan-lodha-chairman-house-of-abhinandan-lodha": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:45:58"
+    },
+    "https://www.hoabl.com/news-and-media/digital-land-sales-young-buyers-and-20-cagr-how-abhinandan-lodha-is-redefining-india-s-land-investment-playbook": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:46:04"
+    },
+    "https://www.hoabl.com/news-and-media/every-indian-has-a-hunger-to-own-land-abhinandan-lodha-charts-real-bharat-s-realty-future": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:46:10"
+    },
+    "https://www.hoabl.com/news-and-media/hoabl-launches-new-campaign-for-ayodhya-project-featuring-ranbir-kapoor": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:46:16"
+    },
+    "https://www.hoabl.com/news-and-media/how-ho-abl-is-turning-branded-land-into-india-s-next-real-estate-category": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:46:23"
+    },
+    "https://www.hoabl.com/news-and-media/featured-news-and-article": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:46:29"
+    },
+    "https://www.hoabl.com/news-and-media/leaders-of-tomorrow-season-14-abhinandan-lodha-ritwika-gupta-et-now": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:46:35"
+    },
+    "https://www.hoabl.com/news-and-media/mr-abhinandan-lodha-sold-640-cr-homes-using-ai": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:46:41"
+    },
+    "https://www.hoabl.com/news-and-media/ranbir-kapoor-acquires-land-parcel-in-ayodhya": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:46:47"
+    },
+    "https://www.hoabl.com/news-and-media/ranbir-kapoor-buys-land-in-ayodhya-worth-rs-3-31-crore-invests-in-the-sarayu-landmark-project": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:46:53"
+    },
+    "https://www.hoabl.com/news-and-media/republic-business-leadership-conclave-live-abhinandan-lodha-on-building-real-estate-in-real-bharat": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:46:59"
+    },
+    "https://www.hoabl.com/news-and-media/republic-world-abhinandan-lodha-at-republic-visionary-indians-mumbai-capital-capability-and-confidence": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:47:05"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-signs-kartik-aaryan-as-brand-ambassador-for-nagpur-marina": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:55:48"
+    },
+    "https://www.hoabl.com/news-and-media/the-real-asset-show-ayodhya-s-real-estate-boom-spiritual-tourism-fuels-4-x-land-price-surge": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:47:17"
+    },
+    "https://www.hoabl.com/news-and-media/visibility-is-just-the-starting-point": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:47:23"
+    },
+    "https://www.hoabl.com/news-and-media/abhinandan-lodha-is-selling-real-estate-exclusively-online": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:47:29"
+    },
+    "https://www.hoabl.com/news-and-media/abhishek-bachchan-buys-six-flats-in-mumbai-and-the-whopping-price-will-shock-you": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:47:35"
+    },
+    "https://www.hoabl.com/news-and-media/after-amitabh-bachchan-kriti-sanon-now-buys-a-2-000-sq-ft-property-in-alibaug": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:47:41"
+    },
+    "https://www.hoabl.com/news-and-media/akshaya-tritiya-2026-key-factors-to-consider-before-buying-property": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:47:47"
+    },
+    "https://www.hoabl.com/news-and-media/amitabh-bachchan-buys-land-parcel-from-hoabl-to-build-luxury-villa-in-alibaug": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:47:53"
+    },
+    "https://www.hoabl.com/news-and-media/amitabh-bachchan-buys-land-parcel-in-alibaug-to-build-luxury-villa-in-beach-town": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:47:59"
+    },
+    "https://www.hoabl.com/news-and-media/amitabh-bachchan-buys-plot-in-ayodhya-5-points-about-the-saraayu-project": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:48:06"
+    },
+    "https://www.hoabl.com/news-and-media/ayodhya-echoed-in-foreign-countries": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:48:11"
+    },
+    "https://www.hoabl.com/news-and-media/ayodhya-ram-temple-amitabh-bachchan-buys-plot-for-rs-14-5-crore-in-city": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:48:17"
+    },
+    "https://www.hoabl.com/news-and-media/ayodhya-strategic-transformation-hoabl-showcases-historic-events-in-delhi-dubai-new-york-simultaneously": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:48:23"
+    },
+    "https://www.hoabl.com/news-and-media/ayodhya-to-get-investments-of-over-rs-10-155-cr-from-up-govt-at-gbc": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:48:29"
+    },
+    "https://www.hoabl.com/news-and-media/barsatein-actor-kushal-tandon-invests-in-a-new-alibaug-project-after-kriti-sanon-reports": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:48:35"
+    },
+    "https://www.hoabl.com/news-and-media/blue-zone-mumbai-the-house-of-abhinandan-lodha": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:48:42"
+    },
+    "https://www.hoabl.com/news-and-media/bollywood-news-kushal-tandon-joins-alibaug-s-elite-at-sol-de-alibaug-now-neighbors-with-kriti-sanon-and-amitabh-bachchan": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:48:49"
+    },
+    "https://www.hoabl.com/news-and-media/book-the-plot-in-just-one-click-1": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:48:56"
+    },
+    "https://www.hoabl.com/news-and-media/budget-2024-announcements-impact-and-highlights-live-updates-abhinandan-lodha-commends-holistic-approach-in-budget": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:49:02"
+    },
+    "https://www.hoabl.com/news-and-media/celebrities-viral-campaigns-how-to-brand-land-and-sell-it-online-too": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:49:08"
+    },
+    "https://www.hoabl.com/news-and-media/fpj-interview-transforming-land-ownership-through-wellness-and-sustainability-saurabh-jain-cmo-of-the-house-of-abhinandan-lodha": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:49:14"
+    },
+    "https://www.hoabl.com/news-and-media/gauging-the-realty-fervour-with-the-house-of-abhinandan-lodha": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:49:20"
+    },
+    "https://www.hoabl.com/news-and-media/hoabl-and-mittal-builders-partner-for-a-township-project-in-naigaon-near-mumbai-having-3000-crore-potential": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:49:26"
+    },
+    "https://www.hoabl.com/news-and-media/hoabl-enters-nagpur-with-paramotor-display-over-futala-lake": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:49:32"
+    },
+    "https://www.hoabl.com/news-and-media/hoabl-marks-its-entry-into-nagpur-with-unveiling-of-nagpur-marina": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:49:38"
+    },
+    "https://www.hoabl.com/news-and-media/hoabl-new-development-one-goa-with-triptii-dimri-as-face-of-the-project": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:49:44"
+    },
+    "https://www.hoabl.com/news-and-media/hoabl-ropes-in-esha-deol-to-design-luxury-villas-in-alibaug": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:49:50"
+    },
+    "https://www.hoabl.com/news-and-media/hoabls-codename-s-e-z-vrindavan-redefined-spiritual-investment-through-innovation": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:49:56"
+    },
+    "https://www.hoabl.com/news-and-media/hoabl-sets-guinness-world-record-for-largest-floral-mosaic-logo-in-vrindavan": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:50:02"
+    },
+    "https://www.hoabl.com/news-and-media/hoabl-saurabh-jain-on-how-2025-pushed-real-estate-marketing-into-digital-first-discovery": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:50:09"
+    },
+    "https://www.hoabl.com/news-and-media/hoabl-takes-ayodhya-global-amitabh-bachchan-was-a-customer-before-becoming-ambassador": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:50:14"
+    },
+    "https://www.hoabl.com/news-and-media/house-of-abhinandan-lodha-aims-rs-10-000-crore-pre-sales-in-2029-1": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:50:20"
+    },
+    "https://www.hoabl.com/news-and-media/house-of-abhinandan-lodha-buys-over-352-acres-in-key-cities-for-rs-3-000-cr": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:50:33"
+    },
+    "https://www.hoabl.com/news-and-media/house-of-abhinandan-lodha-eyes-30-growth-in-property-sales-in-fy-25": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:50:39"
+    },
+    "https://www.hoabl.com/news-and-media/house-of-abhinandan-lodha-launches-miros-in-goa": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:50:46"
+    },
+    "https://www.hoabl.com/news-and-media/house-of-abhinandan-lodha-partners-with-zepto-to-help-investors-buy-branded-plots-in-its-vrindavan-project": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:50:52"
+    },
+    "https://www.hoabl.com/news-and-media/house-of-abhinandan-lodha-ayodhya-abhinandan-lodha": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:50:59"
+    },
+    "https://www.hoabl.com/news-and-media/how-hoabl-is-turning-branded-land-into-india-s-next-real-estate-category": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:51:05"
+    },
+    "https://www.hoabl.com/news-and-media/how-technology-is-rewriting-india-s-land-story": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:51:11"
+    },
+    "https://www.hoabl.com/news-and-media/how-the-house-of-abhinandan-lodha-is-tackling-india-s-land-ownership-anxieties-1": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:51:18"
+    },
+    "https://www.hoabl.com/news-and-media/indigo-hospitality-to-open-alibaug-outlet-in-fy-25-with-the-house-of-abhinandan-lodha": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:51:24"
+    },
+    "https://www.hoabl.com/news-and-media/investing-rs-3-000-crore-in-6-new-locations-expect-1-billion-topline-from-there-abhinandan-lodha": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:51:29"
+    },
+    "https://www.hoabl.com/news-and-media/kahaaniyaan-jo-riwaaz-badlein-ft-amitabh-bachchan": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:51:36"
+    },
+    "https://www.hoabl.com/news-and-media/kartik-aaryan-invests-2-crore-in-alibaug-plot-becomes-neighbours-with-amitabh-bachchan-and-kriti-sanon": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:51:42"
+    },
+    "https://www.hoabl.com/news-and-media/kriti-sanon-buys-plot-in-the-house-of-abhinandan-lodha-s-premium-project-at-alibaug": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:51:55"
+    },
+    "https://www.hoabl.com/news-and-media/land-vs-residential-home-buying-where-should-investors-put-their-money": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:52:01"
+    },
+    "https://www.hoabl.com/news-and-media/mumbai-s-elite-lap-up-vacation-homes-for-privacy-and-exclusivity": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:52:06"
+    },
+    "https://www.hoabl.com/news-and-media/on-women-s-day-the-house-of-abhinandan-lodha-inspires-women-to-invest-in-land": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:52:12"
+    },
+    "https://www.hoabl.com/news-and-media/plot-in-10-mins-house-of-abhinandan-lodha-partners-with-zepto-for-instant-land-buys": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:52:18"
+    },
+    "https://www.hoabl.com/news-and-media/plots-or-apartments-where-to-invest": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:52:25"
+    },
+    "https://www.hoabl.com/news-and-media/ram-s-city-reimagined-abhinandan-lodha-on-ayodhya-s-real-estate-future-fpj-exclusive": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:52:31"
+    },
+    "https://www.hoabl.com/news-and-media/ram-temple-consecration-event-amitabh-bachchan-buys-plot-for-home-in-ayodhya": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:52:44"
+    },
+    "https://www.hoabl.com/news-and-media/real-estate-mogul-abhinandan-lodha-on-1-200-crore-ayodhya-investment": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:52:50"
+    },
+    "https://www.hoabl.com/news-and-media/realty-firm-the-house-of-abhinandan-lodha-plans-rs-3-000-crore-investment-in-up-to-build-townships": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:53:03"
+    },
+    "https://www.hoabl.com/news-and-media/selling-real-estate-without-buyer-even-visiting-the-location-abhinandan-lodha-podcast": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:53:09"
+    },
+    "https://www.hoabl.com/news-and-media/sussanne-khan-collaborates-with-the-house-of-abhinandan-lodha-on-alibaug-project": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:53:15"
+    },
+    "https://www.hoabl.com/news-and-media/sussanne-khan-joins-the-house-of-abhinandan-lodha-for-alibaug-project-1": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:53:21"
+    },
+    "https://www.hoabl.com/news-and-media/temple-fillip-to-ayodhya-s-economy": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:53:27"
+    },
+    "https://www.hoabl.com/news-and-media/the-aspiration-is-to-build-an-institution-that-survives-beyond-me-abhinandan-lodha": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:53:33"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-brings-indigo-hospitality-to-alibaug": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:53:39"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-hoabl-announces-3-mega-projects-in-mumbai-eyes-rs-3500-crore-revenue": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:53:46"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-revolutionizes-real-estate-with-groundbreaking-app-only-launch-of-imperial-goa": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:53:52"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-s-gulf-of-goa-project-sold-out-within-just-two-weeks-of-launch": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:53:58"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-to-buy-land-in-13-new-cities": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:54:04"
+    },
+    "https://www.hoabl.com/news-and-media/the-sarayu-reserve-ayodhya-s-only-7-star-branded-land-development-ft-amitabh-bachchan": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:54:10"
+    },
+    "https://www.hoabl.com/news-and-media/think-land-needs-10-crore-advisor-shows-how-25-lakh-and-a-jv-can-deliver-2-x-returns": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:54:16"
+    },
+    "https://www.hoabl.com/news-and-media/up-global-investors-summit-2023-the-house-of-abhinandan-lodha-plans-to-invest-rs-1-800-cr-in-over-600-acres-across-the-state": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:54:22"
+    },
+    "https://www.hoabl.com/news-and-media/uttar-pradesh-real-estate-sector-set-for-massive-growth-with-rs-50000-crore-projects": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:54:28"
+    },
+    "https://www.hoabl.com/news-and-media/with-investment-of-rs-50-000-crore-uttar-pradesh-s-realty-sector-set-for-a-boom": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:54:34"
+    },
+    "https://www.hoabl.com/news-and-media/young-pros-rewriting-realty-show-script": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:54:40"
+    },
+    "https://www.hoabl.com/news-and-media/zameen-se-bante-ho-ap-ft-amitabh-bachchan": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:54:47"
+    },
+    "https://www.hoabl.com/news-and-media/bollywood-icon-ranbir-kapoor-buys-land-in-ayodhya": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:54:53"
+    },
+    "https://www.hoabl.com/news-and-media/boman-irani-and-aparshakti-khurana-opt-for-a-no-frills-land-deal-in-latest-ad-campaign": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:54:59"
+    },
+    "https://www.hoabl.com/news-and-media/ho-abl-sets-guinness-world-record-in-vrindavan-with-world-s-largest-floral-logo": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:55:05"
+    },
+    "https://www.hoabl.com/news-and-media/shri-amitabh-bachchan-acquires-2-67-acre-land-parcel-for-35-crore-from-house-of-abhinandan-lodha-hoabl-in-ayodhya-near-hoabl-the-sarayu": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:55:18"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-and-esha-dharmendra-deol-design-collaborate-on-ho-abl-s-marquee-luxury-villa-project-at-alibaug": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:55:24"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-ho-abl-brings-vrindavan-to-life-with-an-immersive-mixed-reality-experience": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:55:30"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-ho-abl-makes-a-grand-entry-into-nagpur-with-a-spectacular-aerial-display-over-futala-lake": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:55:36"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-ho-abl-partners-with-zepto-to-make-land-investments-even-faster": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:55:42"
+    },
+    "https://www.hoabl.com/news-and-media/the-house-of-abhinandan-lodha-unveils-miros-hotels-a-new-era-of-luxury-hospitality": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:55:54"
+    },
+    "https://www.hoabl.com/legal-documents/aero-estate": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:56:00"
+    },
+    "https://www.hoabl.com/legal-documents/codename-golden-triangle-mumbai": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:56:13"
+    },
+    "https://www.hoabl.com/legal-documents/estate-villas-at-gulf-of-goa": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:56:19"
+    },
+    "https://www.hoabl.com/legal-documents/gulf-of-goa": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:56:24"
+    },
+    "https://www.hoabl.com/legal-documents/imperial-goa": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:56:37"
+    },
+    "https://www.hoabl.com/legal-documents/isle-of-bliss": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:56:43"
+    },
+    "https://www.hoabl.com/legal-documents/mission-blue-zone": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:56:49"
+    },
+    "https://www.hoabl.com/legal-documents/one-global-goa": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:56:55"
+    },
+    "https://www.hoabl.com/legal-documents/sol-de-alibaug": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:57:01"
+    },
+    "https://www.hoabl.com/legal-documents/the-elements-foothills-of-matheran": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:57:07"
+    },
+    "https://www.hoabl.com/legal-documents/the-sarayu-reserve": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:57:13"
+    },
+    "https://www.hoabl.com/legal-documents/tomorrowland": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:57:19"
+    },
+    "https://www.hoabl.com/legal-documents/tomorroworld": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:57:25"
+    },
+    "https://www.hoabl.com/legal-documents/tomorrowview": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:57:31"
+    },
+    "https://www.hoabl.com/life-at-hoabl/mep": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:57:37"
+    },
+    "https://www.hoabl.com/life-at-hoabl/planning-engineer": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:57:44"
+    },
+    "https://www.hoabl.com/life-at-hoabl/qa-qc-manager-engineer": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:57:50"
+    },
+    "https://www.hoabl.com/life-at-hoabl/sales-manager": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:57:56"
+    },
+    "https://www.hoabl.com/life-at-hoabl/sourcing-team-lead": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:58:02"
+    },
+    "https://www.hoabl.com/life-at-hoabl/store-officer": {
+        "ur": "0",
+        "status": "SUCCESS",
+        "timestamp": "2026-08-17 16:58:08"
+    }
+}
