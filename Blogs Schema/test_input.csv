@@ -1,0 +1,382 @@
+URL,Schema code
+https://www.hoabl.com/property/vrindavan,"{
+""@context"": ""https://schema.org"",
+""@graph"": [
+{
+""url"": ""https://www.hoabl.com/"",
+""name"": ""The House of Abhinandan Lodha"",
+""@type"": ""Organization"",
+""address"": {
+""@type"": ""PostalAddress"",
+""postalCode"": ""400011"",
+""addressRegion"": ""Maharashtra"",
+""streetAddress"": ""3rd Floor, Lodha Excelus, Apollo Mills Compound, NM Joshi Marg, Mahalakshmi"",
+""addressCountry"": ""IN"",
+""addressLocality"": ""Mumbai""
+},
+""description"": ""The House of Abhinandan Lodha is a branded land developer focused on making land ownership smarter, transparent and accessible."",
+""alternateName"": ""HOABL""
+},
+{
+""@type"": ""BreadcrumbList"",
+""@context"": ""https://schema.org/"",
+""itemListElement"": [
+{
+""item"": ""https://www.hoabl.com"",
+""name"": ""Home"",
+""@type"": ""ListItem"",
+""position"": 1
+},
+{
+""item"": ""https://www.hoabl.com/property/vrindavan"",
+""name"": ""Plots in Vrindavan"",
+""@type"": ""ListItem"",
+""position"": 2
+}
+]
+},
+{
+""@type"": ""ImageObject"",
+""creator"": {
+""name"": ""The House of Abhinandan Lodha"",
+""@type"": ""Organization""
+},
+""contentUrl"": ""https://hoabl-bucket.s3.ap-south-1.amazonaws.com/Plots_in_Vrindavan_jpg_ae2db1b7b4.webp"",
+""creditText"": ""The House of Abhinandan Lodha"",
+""copyrightNotice"": ""The House of Abhinandan Lodha""
+},
+{
+""url"": ""https://www.hoabl.com/"",
+""name"": ""The House of Abhinandan Lodha"",
+""@type"": ""WebSite"",
+""inLanguage"": ""en-IN""
+},
+{
+""@id"": ""https://www.hoabl.com/property/vrindavan#webpage"",
+""url"": ""https://www.hoabl.com/property/vrindavan"",
+""name"": ""Premium Land and Plots in Vrindavan"",
+""@type"": [
+""WebPage"",
+""CollectionPage""
+],
+""isPartOf"": {
+""url"": ""https://www.hoabl.com/"",
+""@type"": ""WebSite""
+},
+""description"": ""Buy land in Vrindavan with HoABL. Discover residential plots, property for sale and real estate in Vrindavan with transparent plot rates. Enquire now.""
+},
+{
+""name"": ""Real Estate Listings in Vrindavan"",
+""@type"": ""ItemList"",
+""numberOfItems"": 2,
+""itemListElement"": [
+{
+""url"": ""https://www.hoabl.com/projects/the-raas-villas"",
+""@type"": ""ListItem"",
+""position"": 1
+},
+{
+""url"": ""https://www.hoabl.com/projects/navratna-at-vrindavan-global"",
+""@type"": ""ListItem"",
+""position"": 2
+}
+]
+},
+{
+""name"": ""Vrindavan, Uttar Pradesh"",
+""@type"": ""Place"",
+""address"": {
+""@type"": ""PostalAddress"",
+""addressRegion"": ""Uttar Pradesh"",
+""addressCountry"": ""IN"",
+""addressLocality"": ""Vrindavan""
+},
+""description"": ""Vrindavan is a spiritual and cultural destination in Uttar Pradesh offering planned land ownership opportunities for residential use, second-home planning and long-term ownership.""
+},
+{
+""@type"": ""FAQPage"",
+""mainEntity"": [
+{
+""name"": ""Is it good to buy property in Vrindavan?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Absolutely. Vrindavan is a good place to invest for those interested in land, future development or long-term planning. Property in Vrindavan is worth considering because of its spiritual value, location, and planned property development."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""What are the plot rates in Vrindavan?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Plot rates in Vrindavan can vary based on location, plot size, access, land-use status, approvals, project infrastructure and amenities. Buyers should check the latest plot rate in Vrindavan and confirmed project pricing before shortlisting."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""What affects property rates in Vrindavan?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Various factors impact Vrindavan property rates, including location, connectivity to main routes or landmarks, plot size, usage, approval status and project infrastructure. Vrindavan land price may also vary depending on whether the land is part of a brand planned development."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""What is the difference between standalone land and planned plots for sale in Vrindavan?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""A standalone property will require the buyer to independently verify the property�s access to roads and basic infrastructure such as water and electricity, verify the property�s zoned use and required development approvals, assess the state of the developed infrastructure on the property and verify all the supporting documents. On the other hand, plots for sale that are part of a Planned Development in Vrindavan will typically have a well-thought-out layout, complete with internal infrastructure, having been developed as a project."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Are residential plots available in Vrindavan?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Yes, residential plots in Vrindavan may be available through planned residential projects in Vrindavan, subject to inventory, land-use permissions and approvals. Buyers should check plot size, layout details, title documents, approval status and project registration before proceeding."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Are MVDA approved plots in Vrindavan available?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""MVDA approved plots in Vrindavan may be available depending on project location and local authority approvals. Buyers should verify the approval status, land-use category, layout plan, authority documents and registration details before purchase."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Do they have RERA-approved plots in Vrindavan?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Yes, there are plots available in Vrindavan with RERA Approval. HoABL provides RERA details, and it is advisable for a buyer to check the RERA number, approval documents, project disclosures and more before moving ahead."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Are plots available near Prem Mandir in Vrindavan?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Buyers should get all the necessary information about the precise location, distance, connectivity, etc. and then take the approval regarding the plot in Vrindavan near Prem Mandir. The proximity of a landmark can be helpful, but the main checks should be legal, plan/layout, and documentation."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Are plots available in Mathura-Vrindavan?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Yes, depending on the availability of plots in the project, location of the project and approval status, plots in Vrindavan Mathura can be available."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Can I buy land in Vrindavan for residential use?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Yes, buyers can look for land in Vrindavan for residential purposes, subject to Land Use permissions, approvals and project guidelines."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Is Vrindavan good for long-term property ownership?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Vrindavan is a city of immense spiritual significance and has become a tourist destination; therefore, it could be considered a potential investment destination. Buyers must still make an evaluation on the basis of location, sanctions, infrastructure, documents and future utilisation of Vrindavan properties."",
+""@type"": ""Answer""
+}
+}
+]
+}
+]
+}"
+https://www.hoabl.com/property/anjarle,"{
+""@context"": ""https://schema.org"",
+""@graph"": [
+{
+""url"": ""https://www.hoabl.com/"",
+""name"": ""The House of Abhinandan Lodha"",
+""@type"": ""Organization"",
+""address"": {
+""@type"": ""PostalAddress"",
+""postalCode"": ""400011"",
+""addressRegion"": ""Maharashtra"",
+""streetAddress"": ""3rd Floor, Lodha Excelus, Apollo Mills Compound, NM Joshi Marg, Mahalakshmi"",
+""addressCountry"": ""IN"",
+""addressLocality"": ""Mumbai""
+},
+""description"": ""The House of Abhinandan Lodha is a branded land developer focused on making land ownership smarter, transparent and accessible."",
+""alternateName"": ""HOABL""
+},
+{
+""@type"": ""BreadcrumbList"",
+""@context"": ""https://schema.org/"",
+""itemListElement"": [
+{
+""item"": ""https://www.hoabl.com"",
+""name"": ""Home"",
+""@type"": ""ListItem"",
+""position"": 1
+},
+{
+""item"": ""https://www.hoabl.com/property/anjarle"",
+""name"": ""Plots and Land For Sale in Anjarle"",
+""@type"": ""ListItem"",
+""position"": 2
+}
+]
+},
+{
+""@type"": ""ImageObject"",
+""creator"": {
+""name"": ""The House of Abhinandan Lodha"",
+""@type"": ""Organization""
+},
+""contentUrl"": ""https://hoabl-bucket.s3.ap-south-1.amazonaws.com/Land_for_sale_in_Anjarle_jpg_8e1a1d97f0.webp"",
+""creditText"": ""The House of Abhinandan Lodha"",
+""copyrightNotice"": ""The House of Abhinandan Lodha""
+},
+{
+""url"": ""https://www.hoabl.com/"",
+""name"": ""The House of Abhinandan Lodha"",
+""@type"": ""WebSite"",
+""inLanguage"": ""en-IN""
+},
+{
+""@id"": ""https://www.hoabl.com/property/anjarle#webpage"",
+""url"": ""https://www.hoabl.com/property/anjarle"",
+""name"": ""Land For Sale In Anjarle"",
+""@type"": [
+""WebPage"",
+""CollectionPage""
+],
+""isPartOf"": {
+""url"": ""https://www.hoabl.com/"",
+""@type"": ""WebSite""
+},
+""description"": ""Explore land and plots for sale in Anjarle by The House of Abhinandan Lodha� in the coastal Konkan region of Maharashtra, with planned land ownership opportunities surrounded by sea, hills and nature.""
+},
+{
+""name"": ""Real Estate Listings in Anjarle"",
+""@type"": ""ItemList"",
+""numberOfItems"": 1,
+""itemListElement"": [
+{
+""url"": ""https://www.hoabl.com/projects/isle-of-anjarle"",
+""@type"": ""ListItem"",
+""position"": 1
+}
+]
+},
+{
+""name"": ""Anjarle, Maharashtra"",
+""@type"": ""Place"",
+""address"": {
+""@type"": ""PostalAddress"",
+""addressRegion"": ""Maharashtra"",
+""addressCountry"": ""IN"",
+""addressLocality"": ""Anjarle""
+},
+""description"": ""Anjarle is a coastal village in Dapoli taluka of Ratnagiri district, Maharashtra, known for Anjarle Beach, coconut groves, hillside surroundings and its location along the Konkan coast.""
+},
+{
+""@type"": ""FAQPage"",
+""mainEntity"": [
+{
+""name"": ""Is Anjarle a good place to buy land or plots?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Yes, Anjarle can be considered by buyers looking for coastal plots, second-home opportunities in Konkan or villa-led living. Buyers should verify the project's location, approvals, land-use status and documentation before proceeding."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Can land in Anjarle be used for a holiday home or homestay?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Anjarle may suit buyers planning a holiday home because of its beach setting, hillside surroundings, coconut groves and quieter coastal environment. Buyers should verify land use, approvals, accessibility, project infrastructure and whether the intended use is permitted."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Why do buyers consider Anjarle for coastal land ownership?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Buyers consider Anjarle for its Konkan coastline, beach environment, coconut groves, sea breeze and surrounding hills. It may appeal to those planning a future home, second home or long-term coastal land ownership."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Where is Anjarle located?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Anjarle is located in Dapoli taluka in Maharashtra's Konkan region. It forms part of the coastal Dapoli belt and is associated with Anjarle Beach and nearby Konkan villages."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""What are villa plots in Anjarle?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Villa plots in Anjarle are land parcels that may be suitable for constructing a villa subject to applicable approvals and project guidelines. Buyers should verify plot size, layout, land use, access and documentation before purchase."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""What should buyers check before considering sea view land in Anjarle?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Buyers should verify the exact location, road accessibility, distance from the beach, land-use status, NA status where applicable, coastal regulations, project approvals and title documents before considering sea-view land in Anjarle."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Are NA plots relevant when buying land in Anjarle?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Yes, NA status may be relevant where the proposed use is residential or villa-led. Buyers should verify the applicable NA or conversion order, approved land use, layout approvals and registration documents."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Can I buy land in Anjarle for a second home?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Yes, buyers may consider land in Anjarle for second-home planning, subject to the applicable project approvals and land-use permissions. Access, documentation and suitability for the intended residential use should also be verified."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""What affects land or plot prices in Anjarle?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Land and plot prices in Anjarle can vary based on location, sea-view potential, road access, plot size, land-use status, NA status, project infrastructure, amenities and clarity of documentation."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""What should I check before buying land in Anjarle?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Buyers should verify title and ownership history, land records such as the 7/12 extract, survey details, boundaries, land use, NA status where applicable, road access, encumbrances, registration documents and RERA details where applicable."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""What documents are required before buying land in Anjarle?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Relevant documents can include title papers, sale deed, 7/12 extract or applicable land records, survey documents, NA order where applicable, tax receipts, encumbrance certificate, approved layout details and RERA information where applicable."",
+""@type"": ""Answer""
+}
+},
+{
+""name"": ""Is RERA registration important when buying plots in Anjarle?"",
+""@type"": ""Question"",
+""acceptedAnswer"": {
+""text"": ""Yes, where RERA applies, buyers should verify the project's RERA registration and the project information disclosed by the developer before purchasing a plot."",
+""@type"": ""Answer""
+}
+}
+]
+}
+]
+}"

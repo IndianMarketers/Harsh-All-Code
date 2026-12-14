@@ -1,0 +1,138 @@
+/**
+ * Indian Marketers Careers - Admin Dashboard Styles
+ */
+
+.im-admin-wrap {
+    margin-top: 20px;
+}
+
+.im-storage-badge {
+    margin: 12px 0;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.im-storage-outside {
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #065f46;
+}
+
+.im-storage-protected {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1e40af;
+}
+
+.im-storage-note {
+    font-size: 11px;
+    color: #475569;
+    font-family: monospace;
+}
+
+.im-admin-filter-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 16px 0 12px 0;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.im-admin-filter-bar .search-box {
+    margin: 0;
+    position: static;
+}
+
+.im-applications-table {
+    margin-top: 8px;
+    background: #ffffff;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+}
+
+.im-applicant-name {
+    font-size: 14px;
+    color: #1e293b;
+}
+
+.im-applicant-phone a {
+    color: #00875a;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.im-applicant-phone a:hover {
+    text-decoration: underline;
+}
+
+.im-job-name {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.im-file-meta,
+.im-time-meta {
+    font-size: 11px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+/* Status Select */
+.im-status-select {
+    font-size: 12px !important;
+    padding: 3px 8px !important;
+    border-radius: 4px !important;
+    border: 1px solid #cbd5e1 !important;
+    background-color: #f8fafc !important;
+    font-weight: 500 !important;
+}
+
+.im-status-select.is-updating {
+    opacity: 0.5;
+}
+
+/* Tags & Badges */
+.im-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.im-tag-success {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.im-tag-danger {
+    background-color: #ffe4e6;
+    color: #be123c;
+}
+
+.im-resend-link {
+    display: inline-block;
+    font-size: 11px;
+    margin-left: 4px;
+    color: #00875a;
+    text-decoration: underline;
+}
+
+.im-delete-link {
+    color: #b91c1c;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.im-delete-link:hover {
+    color: #dc2626;
+    text-decoration: underline;
+}
