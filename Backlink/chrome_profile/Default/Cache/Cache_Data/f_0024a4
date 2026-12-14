@@ -1,0 +1,552 @@
+//#region src/ga.ts
+var e = (e, t, n) => {
+	window.analytics?.track?.(e, {
+		semrush_product_name: "subscription_info",
+		semrush_team: "ginger_team",
+		state: t,
+		item_label: n,
+		item_location: "subinfo_notification"
+	});
+}, t = () => {
+	e("show", "payment_failed", "notification");
+}, n = () => {
+	e("click", "payment_failed", "try_another_card");
+}, r = () => {
+	e("click", "payment_failed", "learn_more");
+}, i = () => {
+	e("click", "payment_failed", "close");
+}, a = () => {
+	e("show", "card_expiring", "notification");
+}, o = () => {
+	e("click", "card_expiring", "try_another_card");
+}, s = () => {
+	e("click", "card_expiring", "learn_more");
+}, c = () => {
+	e("click", "card_expiring", "close");
+}, l = {
+	paymentFailed: "Unable to process your recurring payment of {paymentAmount} {currency} for your Semrush subscription. Your account may be downgraded and you may lose your project data.",
+	cardExpiring: "Credit card {digits} linked to your account will expire soon. Your account may be downgraded and you may lose your project data.",
+	tryOtherCard: "Try another card",
+	learnMore: "Learn more",
+	close: "Close"
+}, u = {
+	en: l,
+	de: {
+		paymentFailed: "Ihre wiederkehrende Zahlung von {paymentAmount} {currency} für Ihr Semrush-Abonnement konnte nicht verarbeitet werden. Möglicherweise wird Ihr Konto herabgestuft und Sie verlieren Ihre Projektdaten.",
+		cardExpiring: "Die mit Ihrem Konto verknüpfte Kreditkarte {digits} läuft in Kürze ab. Möglicherweise wird Ihr Konto herabgestuft und Sie verlieren Ihre Projektdaten.",
+		tryOtherCard: "Andere Karte versuchen",
+		learnMore: "Mehr erfahren",
+		close: "Schließen"
+	},
+	es: {
+		paymentFailed: "No se puede procesar el pago periódico de {paymentAmount}\xA0{currency} de tu suscripción a Semrush. Tu cuenta podría cambiar de nivel y podrías perder los datos de tu proyecto.",
+		cardExpiring: "La tarjeta de crédito {digits} vinculada a tu cuenta está a punto de caducar. Tu cuenta podría cambiar de nivel y podrías perder los datos de tu proyecto.",
+		tryOtherCard: "Intenta con otra tarjeta",
+		learnMore: "Leer más",
+		close: "Cerrar"
+	},
+	fr: {
+		paymentFailed: "Impossible de traiter votre paiement récurrent de {paymentAmount} {currency} pour votre abonnement Semrush. Votre compte risque d’être rétrogradé et vous pourriez perdre les données de votre projet.",
+		cardExpiring: "La carte bancaire {digits} associée à votre compte arrive bientôt à expiration. Votre compte risque d’être rétrogradé et vous pourriez perdre les données de votre projet.",
+		tryOtherCard: "Essayez une autre carte",
+		learnMore: "En savoir plus",
+		close: "Fermer"
+	},
+	it: {
+		paymentFailed: "Impossibile elaborare il pagamento automatico di {paymentAmount} {currency} per il tuo abbonamento a Semrush. Il tuo account potrebbe subire un downgrade e potresti perdere i dati dei progetti.",
+		cardExpiring: "La carta di credito {digits} legata al tuo account scadrà presto. Il tuo account potrebbe subire un downgrade e potresti perdere i dati dei progetti.",
+		tryOtherCard: "Prova un'altra carta",
+		learnMore: "Per saperne di più",
+		close: "Chiudi"
+	},
+	ja: {
+		paymentFailed: "Semrushサブスクリプションの定期支払（{paymentAmount} {currency}）を処理できませんでした。アカウントがダウングレードされ、プロジェクトデータが失われる可能性があります。",
+		cardExpiring: "アカウントに紐付けられたクレジットカード（{digits}）は、まもなく失効します。アカウントがダウングレードされ、プロジェクトデータが失われる可能性があります。",
+		tryOtherCard: "別のカードを試す",
+		learnMore: "詳細情報",
+		close: "閉じる"
+	},
+	ko: {
+		paymentFailed: "Semrush 구독에 대한 {paymentAmount}{currency} 정기 결제를 처리할 수 없습니다. 계정이 다운그레이드될 수 있으며 프로젝트 데이터가 손실될 수 있습니다.",
+		cardExpiring: "계정에 연결된 신용카드({digits})가 곧 만료됩니다. 계정이 다운그레이드될 수 있으며 프로젝트 데이터가 손실될 수 있습니다.",
+		tryOtherCard: "다른 카드로 시도하기",
+		learnMore: "더 알아보기",
+		close: "닫기"
+	},
+	nl: {
+		paymentFailed: "De periodieke betaling van {paymentAmount} {currency} voor je Semrush-abonnement kon niet worden verwerkt. Je account kan worden gedowngraded en je kunt je projectgegevens verliezen.",
+		cardExpiring: "De creditcard eindigend op {digits} die aan je account is gekoppeld, verloopt binnenkort. Je account kan worden gedowngraded en je kunt je projectgegevens verliezen.",
+		tryOtherCard: "Probeer een andere kaart",
+		learnMore: "Lees meer",
+		close: "Sluiten"
+	},
+	pl: {
+		paymentFailed: "Nie można przetworzyć Twojej płatności cyklicznej w wysokości {paymentAmount} {currency} za subskrypcję Semrush. Poziom Twojego konta może zostać obniżony i możesz utracić dane projektów.",
+		cardExpiring: "Karta kredytowa {digits} powiązana z Twoim kontem wkrótce straci ważność. Poziom Twojego konta może zostać obniżony i możesz utracić dane projektów.",
+		tryOtherCard: "Spróbuj użyć innej karty",
+		learnMore: "Dowiedz się więcej",
+		close: "Zamknij"
+	},
+	pt: {
+		paymentFailed: "Não foi possível processar o pagamento automático de {currency} {paymentAmount} pelo seu plano de assinatura da Semrush. Sua assinatura poderá ser alterada para uma mais simples, e você poderá perder os dados dos seus projetos.",
+		cardExpiring: "O cartão de crédito terminado em {digits} vinculado à sua conta vai expirar em breve. Sua assinatura poderá ser alterada para uma mais simples, e você poderá perder os dados dos seus projetos.",
+		tryOtherCard: "Tente outro cartão",
+		learnMore: "Saiba mais",
+		close: "Fechar"
+	},
+	sv: {
+		paymentFailed: "Det gick inte att behandla din återkommande betalning av {paymentAmount} {currency} för ditt Semrush-abonnemang. Ditt konto kan nedgraderas och du kan förlora dina projektdata.",
+		cardExpiring: "Kreditkortet {digits} som är kopplat till ditt konto kommer snart att gå ut. Ditt konto kan nedgraderas och du kan förlora dina projektdata.",
+		tryOtherCard: "Försök med ett annat kort",
+		learnMore: "Läs mer",
+		close: "Stäng"
+	},
+	tr: {
+		paymentFailed: "Semrush aboneliğiniz için {paymentAmount} {currency} tutarındaki aylık ödemenizi işleme alamıyoruz. Abonelik planınız düşürülebilir ve proje verilerinizi kaybedebilirsiniz.",
+		cardExpiring: "Hesabınıza bağlı {digits} numaralı kredi kartının süresi yakında dolacak. Abonelik planınız düşürülebilir ve proje verilerinizi kaybedebilirsiniz.",
+		tryOtherCard: "Başka bir kart deneyin",
+		learnMore: "Daha fazla bilgi edin",
+		close: "Kapat"
+	},
+	vi: {
+		paymentFailed: "Không thể xử lý khoản thanh toán {paymentAmount} {currency} định kỳ cho gói đăng ký Semrush của bạn. Tài khoản có thể bị hạ cấp và bạn có thể mất dữ liệu dự án của mình.",
+		cardExpiring: "Thẻ tín dụng {digits} liên kết với tài khoản của bạn sẽ sớm hết hạn. Tài khoản có thể bị hạ cấp và bạn có thể mất dữ liệu dự án của mình.",
+		tryOtherCard: "Thử thẻ khác",
+		learnMore: "Tìm hiểu thêm",
+		close: "Đóng"
+	},
+	zh: {
+		paymentFailed: "无法为您的 Semrush 订阅处理 {paymentAmount} {currency} 的定期连续付款。您的账户可能被降级，并且您可能丢失您的项目数据。",
+		cardExpiring: "链接至您账户的信用卡 {digits} 即将到期。您的账户可能被降级，并且您可能丢失您的项目数据。",
+		tryOtherCard: "尝试其他银行卡",
+		learnMore: "了解更多",
+		close: "关闭"
+	}
+}, d = (e) => (t, n) => {
+	let r = u?.[e]?.[t] ?? l[t];
+	if (!r) return `Missung translation for "${t}"`;
+	if (!n) return r;
+	for (let [e, t] of Object.entries(n)) r = r.replaceAll(`{${e}}`, String(t));
+	return r;
+}, f = (e) => typeof e != "object" || !e ? !1 : "id" in e && "type" in e && "variables" in e && (e.type === "payment-failed" || e.type === "card-expiring"), p = (e) => Array.isArray(e) ? e.length === 0 || f(e[0]) : !1, m = (e) => typeof e != "object" || !e ? !1 : "expires" in e && typeof e.expires == "number" && "notifications" in e && p(e.notifications), h = class extends Error {
+	response;
+	constructor(e, t) {
+		super(e), this.response = t;
+	}
+}, g = async (e) => {
+	let t = await fetch(`/billing-notifications/${e}`);
+	if (!t.ok) throw new h(`The API responded with ${t.status}`, t);
+	let n;
+	try {
+		n = await t.json();
+	} catch {
+		throw new h("The API responded with an invalid JSON", t);
+	}
+	if (!p(n)) throw new h("The API responded with an invalid data", t);
+	return n;
+}, _ = async (e, t) => {
+	let n = await fetch(`/billing-notifications/${e}/${t}`, { method: "DELETE" });
+	if (!n.ok) throw new h(`The API responded with ${n.status}`, n);
+}, v = (e) => `billing_notifications_${e}`, y = (e) => {
+	localStorage.removeItem(v(e));
+}, b = (e) => {
+	let t = localStorage.getItem(v(e));
+	if (!t) return null;
+	try {
+		let n = JSON.parse(t);
+		if (!m(n)) throw TypeError("CacheRecord has the invalid format");
+		return n.expires < Date.now() ? (y(e), null) : n.notifications;
+	} catch {
+		return y(e), null;
+	}
+}, x = (e, t) => {
+	localStorage.setItem(v(e), JSON.stringify({
+		expires: Date.now() + 1e3 * 60,
+		notifications: t
+	}));
+}, S = (e, t) => ({
+	async getNotifications() {
+		t && y(e);
+		let n = b(e);
+		if (!n) try {
+			n = await g(e), x(e, n);
+		} catch {
+			return console.warn("Unable to load notifications"), [];
+		}
+		return n;
+	},
+	async dismissNotification(t) {
+		try {
+			await _(e, t), y(e);
+		} catch {
+			console.warn("Unable to dismiss a notification");
+		}
+	}
+}), C = "__pay-sol-billing-notifications__", w = {
+	animationContainer: `${C}animationContainer`,
+	visible: `${C}visible`,
+	container: `${C}container`,
+	cardExpiring: `${C}cardExpiring`,
+	paymentFailed: `${C}paymentFailed`,
+	content: `${C}content`,
+	message: `${C}message`,
+	buttonsWrapper: `${C}buttonsWrapper`,
+	cta: `${C}cta`,
+	learnMore: `${C}learnMore`,
+	dismiss: `${C}dismiss`,
+	dismissWrapper: `${C}dismissWrapper`,
+	buttonInner: `${C}buttonInner`,
+	buttonText: `${C}buttonText`,
+	icon: `${C}icon`
+}, T = `
+  .${w.animationContainer} {
+  	max-height: 0px;
+  	overflow: hidden;
+  	transition: max-height 1s;
+  	z-index: 1000;
+  }
+
+  .${w.animationContainer}.${w.visible} {
+    max-height: 320px;
+  }
+
+  .${w.container} {
+  	font-family: Inter, Ubuntu, sans-serif;
+  	-webkit-font-smoothing: antialiased;
+  	color: #fff;
+  	padding: 8px 32px;
+  	align-items: center;
+  	justify-content: center;
+  	position: relative;
+  	display: flex;
+  }
+
+  @media (max-width: 1278px) {
+    .${w.container} {
+      padding: 8px 12px;
+    }
+  }
+
+  .${w.container}.${w.cardExpiring} {
+    background: var(--intergalactic-bg-primary-info, oklch(0.64 0.152 276.7));
+  }
+
+  .${w.container}.${w.paymentFailed} {
+    background: var(--intergalactic-bg-primary-critical, oklch(0.64 0.226 24.5));
+  }
+
+  .${w.content} {
+  	display: flex;
+  	gap: 10px;
+  	align-items: center;
+  	margin: auto;
+  }
+
+  @media (max-width: 1278px) {
+    .${w.content} {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+  }
+
+  .${w.message} {
+  	margin: 0;
+  	align-items: center;
+    color: var(--intergalactic-text-primary-invert, oklch(0.999 0.001 180 / 0.949));
+    font-variant-numeric: lining-nums tabular-nums;
+    font-family: var(--intergalactic-base, Inter);
+    font-size: var(--intergalactic-fs-200, 14px);
+    font-style: normal;
+    font-weight: var(--intergalactic-medium, 500);
+    line-height: var(--intergalactic-lh-200, 142%);
+  }
+
+  @media (max-width: 1278px) {
+    .${w.message} {
+      padding-right: 28px;
+      font-size: var(--intergalactic-fs-300, 16px);
+    }
+
+    .${w.buttonsWrapper} {
+      align-items: flex-start;
+    }
+  }
+
+  .${w.cta} {
+    white-space: nowrap;
+ 	  color: var(--intergalactic-text-primary, rgba(1, 5, 0, .899));
+    background-color: var(--intergalactic-control-primary-invert, #fff);
+    height: var(--intergalactic-form-control-m, 28px);
+    border-radius: var(--intergalactic-control-rounded, 6px);
+    font-size: var(--intergalactic-fs-200, 14px);
+    display: flex;
+    padding: 0 var(--intergalactic-spacing-2x, 8px);
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-weight: var(--intergalactic-medium, 500);
+    line-height: var(--intergalactic-lh-200, 142%);
+    font-family: var(--intergalactic-base, Inter);
+    font-size: var(--intergalactic-fs-200, 14px);
+  }
+
+  .${w.cta}:hover {
+    color: var(--intergalactic-text-primary, rgba(1, 5, 0, .899));
+    background-color: var(--intergalactic-control-primary-invert-hover, #f1f2f2);
+  }
+
+  .${w.cta}:active {
+    color: var(--intergalactic-text-primary, rgba(1, 5, 0, .899));
+    background-color: var(--intergalactic-control-primary-invert-active, #eaebeb);
+  }
+
+  .${w.cta}:focus-visible {
+    z-index: 1;
+    outline-color: var(--intergalactic-keyboard-focus-outline, rgba(0, 32, 221, .469));
+    outline-style: solid;
+    outline-width: 2px;
+    outline-offset: 2px;
+    transition-duration: calc(var(--intergalactic-duration-extra-fast, 100) * 1ms);
+    transition-timing-function: ease-in-out;
+    transition-property: outline-color, outline-width, outline-offset;
+  }
+
+  .${w.learnMore} {
+    white-space: nowrap;
+    height: var(--intergalactic-form-control-m, 28px);
+    border-radius: var(--intergalactic-control-rounded, 6px);
+    font-size: var(--intergalactic-fs-200, 14px);
+    display: flex;
+    padding: 0 var(--intergalactic-spacing-2x, 8px);
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-weight: var(--intergalactic-medium, 500);
+    line-height: var(--intergalactic-lh-200, 142%);
+    font-family: var(--intergalactic-base, Inter);
+    font-size: var(--intergalactic-fs-200, 14px);
+    color: var(--intergalactic-text-primary-invert, rgba(254, 255, 255, .949));
+    background-color: var(--intergalactic-control-tertiary-invert, transparent);
+  }
+
+  .${w.learnMore}:hover {
+    color: var(--intergalactic-text-primary-invert, rgba(254, 255, 255, .949));
+    background-color: var(--intergalactic-control-tertiary-invert-hover, rgba(232, 255, 227, .145));
+  }
+
+  .${w.learnMore}:active {
+    color: var(--intergalactic-text-primary-invert, rgba(254, 255, 255, .949));
+    background-color: var(--intergalactic-control-tertiary-invert-active, rgba(239, 255, 236, .183));
+  }
+
+  .${w.learnMore}:focus-visible {
+    z-index: 1;
+    outline-color: var(--intergalactic-keyboard-focus-outline, rgba(0, 32, 221, .469));
+    outline-style: solid;
+    outline-width: 2px;
+    outline-offset: 2px;
+    transition-duration: calc(var(--intergalactic-duration-extra-fast, 100) * 1ms);
+    transition-timing-function: ease-in-out;
+    transition-property: outline-color, outline-width, outline-offset;
+  }
+
+  .${w.buttonsWrapper} {
+    display: flex;
+   	gap: 10px;
+  }
+
+  @media (max-width: 767px) {
+    .${w.buttonsWrapper} {
+      width: 100%;
+     	gap: 8px;
+    }
+
+    .${w.buttonsWrapper} > div:first-child {
+      flex-grow: 2;
+    }
+
+    .${w.buttonsWrapper} > div:last-child {
+      flex-grow: 1;
+    }
+  }
+
+  @media (max-width: 1278px) {
+    .${w.dismissWrapper} {
+      position: absolute;
+      top: 4px;
+      right: 4px;
+    }
+  }
+
+  .${w.dismiss} {
+    height: var(--intergalactic-form-control-m, 28px);
+    width: var(--intergalactic-form-control-m, 28px);
+    border-radius: var(--intergalactic-control-rounded, 6px);
+    font-size: var(--intergalactic-fs-200, 14px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-weight: var(--intergalactic-medium, 500);
+    line-height: var(--intergalactic-lh-200, 142%);
+    font-family: var(--intergalactic-base, Inter);
+    font-size: var(--intergalactic-fs-200, 14px);
+    color: var(--intergalactic-text-primary-invert, rgba(254, 255, 255, .949));
+    background-color: var(--intergalactic-control-tertiary-invert, transparent);
+    border: none;
+    cursor: pointer;
+  }
+
+  .${w.dismiss}:hover {
+    color: var(--intergalactic-text-primary-invert, rgba(254, 255, 255, .949));
+    background-color: var(--intergalactic-control-tertiary-invert-hover, rgba(232, 255, 227, .145));
+  }
+
+  .${w.dismiss}:active {
+    color: var(--intergalactic-text-primary-invert, rgba(254, 255, 255, .949));
+    background-color: var(--intergalactic-control-tertiary-invert-active, rgba(239, 255, 236, .183));
+  }
+
+  .${w.dismiss}:focus-visible {
+      z-index: 1;
+      outline-color: var(--intergalactic-keyboard-focus-outline, rgba(0, 32, 221, .469));
+      outline-style: solid;
+      outline-width: 2px;
+      outline-offset: 2px;
+      transition-duration: calc(var(--intergalactic-duration-extra-fast, 100) * 1ms);
+      transition-timing-function: ease-in-out;
+      transition-property: outline-color, outline-width, outline-offset;
+  }
+
+  .${w.icon} {
+  	width: 16px;
+  	height: 16px;
+  	display: inline-block;
+  	user-select: none;
+  	shape-rendering: geometricPrecision;
+  	box-sizing: content-box;
+  	fill: currentColor;
+  }
+`, E = !1, D = () => {
+	if (E) return;
+	let e = document.createElement("style"), t = document.createTextNode(T);
+	e.append(t), document.head.append(e), E = !0;
+}, O = {
+	"card-expiring": w.cardExpiring,
+	"payment-failed": w.paymentFailed
+}, k = (e, { type: t, message: n, ctaText: r, learnMoreText: i, dismissText: a, learnMoreHref: o, onShow: s, onClickCta: c, onClickLearnMore: l, onClickDismiss: u }) => {
+	D();
+	let d = document.createElement("div");
+	return d.className = w.animationContainer, d.role = "status", d.dataset.test = "billing-notifications-header-notification", d.dataset.path = "subinfo_notification", d.innerHTML = `<div class="${w.container} ${O[t]}">
+    <div
+      class="${w.content}"
+      role="status"
+    >
+      <p
+        class="${w.message}"
+        data-test="billing-notifications-typography-text"
+      >
+        ${n}
+      </p>
+      <div class="${w.buttonsWrapper}">
+        <div>
+          <a
+            data-action="try_another_card"
+            class="${w.cta}"
+            tabindex="0"
+            data-test="billing-notifications-header-action-try-other-card"
+            href="/accounts/subscription-info/billing-info/?show_update_card=1"
+          >
+            ${r}
+          </a>
+        </div>
+        <div>
+          <a
+            data-action="learn_more"
+            class="${w.learnMore}"
+            tabindex="0"
+            data-test="billing-notifications-header-action-learn-more"
+            href="${o}"
+          >
+            ${i}
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="${w.dismissWrapper}">
+      <button
+        data-action="dismiss"
+        class="${w.dismiss}"
+        tabindex="0"
+        data-test="billing-notifications-header-close"
+        aria-label="${a}"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="16"
+          height="16"
+          viewBox="0 0 16 16"
+          class="${w.icon}"
+          aria-hidden="true">
+            <path
+              d="M3.323 3.323c-.43.43-.43 1.128 0 1.559L6.44 8l-3.118 3.118a1.102 1.102 0 1 0 1.559 1.56L8 9.558l3.118 3.118a1.102 1.102 0 0 0 1.56-1.559L9.558 8l3.118-3.118a1.102 1.102 0 0 0-1.559-1.56L8 6.442 4.882 3.323a1.102 1.102 0 0 0-1.56 0Z"></path>
+        </svg>
+      </button>
+    </div>
+  </div>`, e.append(d), d.querySelector("[data-action=try_another_card]")?.addEventListener("click", c), d.querySelector("[data-action=learn_more]")?.addEventListener("click", l), d.querySelector("[data-action=dismiss]")?.addEventListener("click", () => {
+		u(), e.removeChild(d);
+	}), s(), setTimeout(() => {
+		requestAnimationFrame(() => d.classList.add(w.visible));
+	}, 500), d;
+}, A = async ({ userId: e, targetNode: l, locale: u }) => {
+	let f = S(e, location.search.includes("test_mode=1")), p = await f.getNotifications();
+	if (p.length === 0) return () => {};
+	let m = d(u), h = p[0];
+	if (!h) return () => {};
+	let g = new Intl.NumberFormat(u, {
+		style: "decimal",
+		minimumFractionDigits: 2,
+		maximumFractionDigits: 2
+	}), _ = null;
+	switch (h.type) {
+		case "card-expiring":
+			_ = k(l, {
+				type: h.type,
+				message: m("cardExpiring", { digits: h.variables.digits ?? "" }),
+				ctaText: m("tryOtherCard"),
+				learnMoreText: m("learnMore"),
+				dismissText: m("close"),
+				learnMoreHref: "/kb/1013-billing-faq#update-cc",
+				onShow: a,
+				onClickCta: o,
+				onClickLearnMore: s,
+				onClickDismiss: () => {
+					f.dismissNotification(h.id), c();
+				}
+			});
+			break;
+		case "payment-failed":
+			_ = k(l, {
+				type: h.type,
+				message: m("paymentFailed", {
+					paymentAmount: g.format(Number(h.variables.payment_amount ?? "0")),
+					currency: (h.variables.currency ?? "").toString().toLocaleUpperCase()
+				}),
+				ctaText: m("tryOtherCard"),
+				learnMoreText: m("learnMore"),
+				dismissText: m("close"),
+				learnMoreHref: "/accounts/subscription-info/payments",
+				onShow: t,
+				onClickCta: n,
+				onClickLearnMore: r,
+				onClickDismiss: () => {
+					f.dismissNotification(h.id), i();
+				}
+			});
+			break;
+	}
+	return () => l.removeChild(_);
+};
+//#endregion
+export { A as mount };

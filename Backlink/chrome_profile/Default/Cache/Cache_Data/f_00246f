@@ -1,0 +1,2068 @@
+<!DOCTYPE html>
+
+
+    <html lang="en">
+        <head>
+            <meta charset="utf-8">
+
+            
+                <title>Multilogin</title>
+            
+
+            <meta property="og:site_name" content="Semrush"><meta property="og:type" content="website"><meta property="og:url" content="https://www.semrush.com/multilogin/"><meta property="og:image" content="https://www.semrush.com/__static__/semrush-logo-700.43215feb8faa.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@semrush"><meta name="twitter:site" content="@semrush"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex, nofollow">
+
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link rel="preconnect" href="https://static.semrush.com">
+            <link rel="preconnect" href="https://www.googletagmanager.com">
+            <link rel="preconnect" href="https://cookiehub.net">
+            <link rel="preconnect" href="https://cdn.cookiehub.eu">
+
+            <link rel="stylesheet"
+                  href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap">
+            <link rel="stylesheet"
+                  href="/__static__/fonts/lazzer/v2/lazzer.css">
+            <link rel="stylesheet"
+                  href="/__static__/fonts/factor_a/v2/factor_a.css">
+
+            <link rel="stylesheet" href="/__static__/webpack/base.943d7e537bf1aab3.css">
+            
+                <link rel="stylesheet" href="/__static__/webpack/toolkit.6bdaf813131b9fd4.css">
+            
+
+            <script>window.__sm2mfp = 'https://static.semrush.com/remote-integrations'</script>
+
+            
+
+
+    <meta name="sentry-trace" content="598f99f5d0784050831d13000531961f-a3dcb02c0dfad5f3-0"><meta name="baggage" content="sentry-trace_id=598f99f5d0784050831d13000531961f,sentry-environment=production.gke.k1,sentry-release=6581923,sentry-public_key=f5ffba3c4abb465d99808c88efad08e7,sentry-transaction=/%7Bservice_location%7D/.%2A,sentry-sample_rate=0.01,sentry-sampled=false,sentry-sample_rand=0.7712208222484513">
+    <script src="/__static__/webpack/runtime.526b6d429d4974a3.js"></script>
+<script src="/__static__/webpack/9233.11d2467369dd64df.js" data-dsn="https://3d1e0e6b0f934f46bb8915f9c81ee308@www.semrush.com/_sentry/195" data-environment="production.gke.k1" data-release="6581923" data-traces-sample-rate="0.05"></script>
+<script src="/__static__/webpack/sentry.c928dcd17d911324.js" data-dsn="https://3d1e0e6b0f934f46bb8915f9c81ee308@www.semrush.com/_sentry/195" data-environment="production.gke.k1" data-release="6581923" data-traces-sample-rate="0.05"></script>
+
+
+
+            
+    <script>
+    
+    window.ANALYTICS_GTM_ID = "GTM-5K82J2";
+    
+
+    window.pendingAnalytics = window.pendingAnalytics || [];
+    window.analytics = {};
+
+    ["track", "setDefaults", "deleteDefaults"].forEach((name) => {
+        window.analytics[name] = function () {
+            pendingAnalytics.push([name, arguments]);
+        };
+    });
+
+    
+        window.analytics.setDefaults("user_id", "5159948");
+    
+        window.analytics.setDefaults("traffic_type", "external");
+    
+        window.analytics.setDefaults("subscription_type", "pro");
+    
+        window.analytics.setDefaults("user_type", "paid");
+    
+    </script>
+    <script async src="https://static.semrush.com/ajst/ajst.js"></script>
+
+
+
+            
+
+    <script>window[Symbol.for("sm2.WebVitalsReporter.config")] = {"team": "cobalt", "product": "multilogin-page", "ip": "110.226.181.236", "userType": "paid", "userId": "5159948"};</script>
+    <script src="/__static__/webpack/smrwv.59dd2b25807579b0.js" defer></script>
+
+
+
+            
+
+    <script>window[Symbol.for("sm2.AmplitudeSessionReplay.config")] = {"api_key": "03db6de0e8473c8ee9cfa19a87990a86", "user_id": 5159948, "sample_rate": 0.02, "product_name": "multilogin-page"};</script>
+    <script src="/__static__/webpack/amplitude_session_replay.6d3e6b596698b953.js" defer></script>
+
+
+
+            <script>
+                window.sm2 = Object.assign(window.sm2 || {}, {"GAexperiments": [], "language": "en", "isSessionCreatedByAdmin": false, "abTestsLabels": ["sidebar.social_content_ai_cleanup", "new_header_launch"], "ipCountryCode": "IN"});
+                
+                    window.sm2.user = {"id": 5159948, "email": "marketing@indianmarketers.in", "registration_date": "2019-11-01T03:13:11-04:00", "short_name": "", "api_key": "68a80fbe36c4b0c50b6fd21cf6cf37b3", "phone": null, "preferred_db": "uk", "is_admin": false, "is_beta": false, "timezone": "Asia/Kolkata", "survey_segment": null};
+                
+                window.sm2.limitOptions = Object.freeze({"seo_toolkit_api_access": 0, "seo_toolkit_tier1": 1, "seo_toolkit_tier2": 0, "seo_toolkit_tier3": 0, "semrush_one_tier_1": 0, "semrush_one_tier_2": 0, "semrush_one_tier_3": 0, "ai_seo_main": 1});
+
+                window.__sm2_get_initial_state__ ??= (() => {
+                    let cache;
+                    const domReady = document.readyState === 'loading'
+                        ? new Promise((resolve) => document.addEventListener('DOMContentLoaded', resolve, { once: true }))
+                        : Promise.resolve();
+                    return () => (cache ??= domReady.then(() => {
+                        const el = document.getElementById('sm2_initial_state');
+                        if (!el) {
+                            throw new Error('sm2_initial_state element missing');
+                        }
+                        return JSON.parse(el.textContent);
+                    }));
+                })();
+
+                window.__sm2_get_initial_state__().then((state) => {
+                    if (typeof window.__sm2init_base__ !== 'function') {
+                        throw new Error(
+                            'window.__sm2init_base__ is not registered. The init_base bundle likely failed to load.',
+                        );
+                    }
+                    window.__sm2init_base__(state.base);
+                });
+            </script>
+
+            
+
+<link rel="stylesheet" href="/__static__/webpack/global_spinner.c7fe2aad87f1e52f.css">
+<script src="/__static__/webpack/global_spinner.8e64f1920e04bc26.js"></script>
+
+
+            
+
+
+    <script src="/__static__/webpack/observer_limit_options.6ef221650aafe2c6.js" data-sample-rate="0.005" data-team="cobalt" data-product="multilogin-page"></script>
+
+
+            <script>
+  window.sm2.getComponent = function queueGetComponentRequest(...args) {
+    const queue = (window[Symbol.for("sm2.getComponent.pending")] ??= []);
+    let resolve;
+    let reject;
+    const promise = new Promise((res, rej) => {
+      resolve = res;
+      reject = rej;
+    });
+    queue.push({args, resolve, reject});
+    return promise;
+  };
+</script>
+
+            
+
+<script src="/__static__/webpack/mf_widgets.47cf2aeb01f07f24.js"></script>
+
+
+            <script>
+window.__sm2_get_initial_state__().then(() => {
+  if (typeof window.__sm2init_component_provider__ !== 'function') {
+    throw new Error(
+      'window.__sm2init_component_provider__ is not registered. The init_component_provider bundle likely failed to load.',
+    );
+  }
+  window.__sm2init_component_provider__();
+});
+</script>
+
+
+            
+                <script>
+  
+  
+  
+  dataLayer = window.dataLayer || [];
+  dataLayer.push({site_is_controlling_cookie_settings_widget: true});
+</script>
+
+            
+
+            
+                <script>
+window.__sm2_get_initial_state__().then((state) => {
+  if (typeof window.__sm2init_searchbar_api__ !== 'function') {
+    throw new Error(
+      'window.__sm2init_searchbar_api__ is not registered. The init_searchbar_api bundle likely failed to load.',
+    );
+  }
+  window.__sm2init_searchbar_api__(state.searchbarApiV1Config);
+});
+
+window.sm2.getSearchbarApi = function queueSearchbarApiRequest(...args) {
+  const queue = (window[Symbol.for("sm2.getSearchbarApi.pending")] ??= []);
+  let resolve;
+  let reject;
+  const promise = new Promise((res, rej) => {
+    resolve = res;
+    reject = rej;
+  });
+  queue.push({ args, resolve, reject });
+  return promise;
+};
+</script>
+
+            
+
+            
+                <script>
+window.__sm2_get_initial_state__().then((state) => {
+  if (typeof window.__sm2init_folders_api__ !== 'function') {
+    throw new Error(
+      'window.__sm2init_folders_api__ is not registered. The init_folders_api bundle likely failed to load.',
+    );
+  }
+  window.__sm2init_folders_api__(state.foldersApiV1Config);
+});
+
+window.sm2.getFoldersApi = function queueProjectsApiRequest(...args) {
+  const queue = (window[Symbol.for("sm2.getFoldersApi.pending")] ??= []);
+  let resolve;
+  let reject;
+  const promise = new Promise((res, rej) => {
+    resolve = res;
+    reject = rej;
+  });
+  queue.push({ args, resolve, reject });
+  return promise;
+};
+</script>
+
+            
+
+            
+
+            
+                
+            
+
+            <script>
+  (function (i) {
+    window[i] =
+      window[i] ||
+      function () {
+        (window[i].dataLayerProxyQueue = window[i].dataLayerProxyQueue || []).push(
+          arguments,
+        );
+      };
+  })('ga');
+</script>
+
+<script src="/__static__/webpack/data_layer_proxy.b3d6d40347046737.js"></script>
+<script>ga("set", "dimension12", 5159948)
+ga("set", "&email", "3f2b176230445686da312b3dbbca3cae451cce440ffbdf87050dffde9a98b8d2")
+ga("set", "dimension2", "Paid-User")
+ga("set", "dimension3", "not set")
+ga("set", "dimension5", "{\"_fbp\": \"fb.1.1785921561857.694927600542392844\"}")
+ga("set", "dimension16", "all tools")</script>
+
+            
+            
+
+            <script src="/jsi18n/" defer></script>
+
+            
+
+
+    <script>
+    window.sm2.billingInfo = {"has_product": true, "is_paid": true, "period": "1 month", "product_group": "PRO", "has_used_trial": false};
+    if (window.sm2.billingInfo.error) {
+      console.warn(window.sm2.billingInfo.error);
+    }
+    </script>
+
+
+
+    <script src="/__static__/webpack/track_billing_info_usage.bc2c0a936bb1481d.js" data-sample-rate="0.005" data-team="cobalt" data-product="multilogin-page"></script>
+
+
+
+            <link rel="dns-prefetch" href="https://www.google.com">
+            <link rel="dns-prefetch" href="https://a.quora.com">
+            <link rel="dns-prefetch" href="https://snap.licdn.com">
+            <link rel="dns-prefetch" href="https://bat.bing.com">
+            <link rel="dns-prefetch" href="https://connect.facebook.net">
+            <link rel="dns-prefetch" href="https://munchkin.marketo.net">
+            <link rel="dns-prefetch" href="https://s.yimg.com">
+            <link rel="dns-prefetch" href="https://analytics.tiktok.com">
+            <link rel="dns-prefetch" href="https://www.google-analytics.com">
+            <link rel="dns-prefetch" href="https://q.quora.com">
+            <link rel="dns-prefetch" href="https://data.adxcel-ec2.com">
+            <link rel="dns-prefetch" href="https://cdn.speedcurve.com">
+            <link rel="dns-prefetch" href="https://streaming.bi.owox.com">
+            <link rel="dns-prefetch" href="https://td.doubleclick.net">
+            <link rel="dns-prefetch" href="https://ad.doubleclick.net">
+            <link rel="dns-prefetch" href="https://google-analytics.bi.owox.com">
+            <link rel="dns-prefetch" href="https://widget.intercom.io">
+            <link rel="dns-prefetch" href="https://sp.analytics.yahoo.com">
+            <link rel="dns-prefetch" href="https://www.facebook.com">
+            <link rel="dns-prefetch" href="https://px.ads.linkedin.com">
+            <link rel="dns-prefetch" href="https://bat.bing.net">
+            <link rel="dns-prefetch" href="https://cdn.mouseflow.com">
+            <link rel="dns-prefetch" href="https://region1.analytics.google.com">
+            <link rel="dns-prefetch" href="https://sentry.semrush.net">
+            <link rel="dns-prefetch" href="https://api.amplitude.com">
+
+            <meta name="theme-color"
+                  media="(prefers-color-scheme: light)"
+                  content="#F6F7F8">
+            <meta name="theme-color"
+                  media="(prefers-color-scheme: dark)"
+                  content="#111317">
+            <meta name="format-detection" content="telephone=no">
+
+            
+
+
+
+
+            <link rel="canonical" href="https://www.semrush.com/multilogin/">
+            
+                <link rel="alternate" hreflang="en" href="https://www.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="de" href="https://de.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="es" href="https://es.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="fr" href="https://fr.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="it" href="https://it.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="nl" href="https://nl.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="pl" href="https://pl.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="pt" href="https://pt.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="sv" href="https://sv.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="vi" href="https://vi.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="tr" href="https://tr.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="zh" href="https://zh.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="ja" href="https://ja.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+                <link rel="alternate" hreflang="ko" href="https://ko.semrush.com/multilogin/?redirect_to=%2Fsearch-bar%2Fapi%2Fsearch%2Ftld%3Ftype%3D1">
+            
+
+            <link rel="manifest" href="/__static__/manifest.c126ad9aade5.json">
+            <link rel="apple-touch-icon"
+                  sizes="180x180"
+                  href="/__static__/apple-touch-icon.fe16ae843d17.png">
+            <link rel="icon" href="/__static__/favicon.d8fbaa3a030a.ico" sizes="any">
+            <link rel="icon"
+                  href="/__static__/favicon.37cab19e6995.svg"
+                  type="image/svg+xml">
+
+            <link rel="search"
+                  type="application/opensearchdescription+xml"
+                  href="/__static__/semrush-opensearch.xml"
+                  title="Semrush.com">
+
+            <!-- #region Remote Component snippet "head_bottom" -->
+<link rel="stylesheet" href="https://static.semrush.com/semrush-navigation/static/64e4319a/231bd2f9.229.css">
+<link rel="stylesheet" href="https://static.semrush.com/semrush-navigation/static/64e4319a/50bda21b.header.css">
+<!-- #endregion -->
+        </head>
+
+        <body>
+            
+
+            <div class="srf-layout"
+                 >
+                
+
+<script src="/__static__/webpack/skip_to_content.2819e1e6693c3115.js" defer></script>
+
+<div class="srf-layout__skip-to-content">
+    <button id="skip-to-content">Skip to content</button>
+</div>
+
+
+                <div class="srf-layout__notification">
+                    
+
+
+                    
+
+                    
+
+
+
+    <div class="js-renewal-notice"></div>
+    <script src="/__static__/webpack/renewal_notice.649b6432550f3a78.js" defer></script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      window.sm2.renderRenewalNotice({
+        daysLeft: 8,
+        period: "1 month",
+        productGroup: "PRO",
+        hasProduct: true,
+        isPaid: true,
+        isSubuser: false,
+        isAuthenticated: true
+      });
+    });
+    </script>
+
+
+
+                    
+
+
+                    
+
+
+                    
+
+
+
+
+                    
+                        
+                        
+
+
+
+                    
+                </div>
+
+                <div class="srf-layout__header">
+                    
+                        <!-- #region Page Slot "page_header_slot" -->
+
+    
+    
+
+<link rel="stylesheet" href="/__static__/webpack/remote_component.d780595a80e5d9c0.css">
+
+
+    <!-- #region Remote Component "toolkit/header" -->
+    <div id="raspberry-semrush-navigation-header">
+  
+  <header class="snav-header" id="snav-header">
+    <div class="snav-header__wrapper">
+      <a
+        class="snav-header__home-button"
+        href="/home/"
+        data-ga4-click
+        data-ga4-item-location="navigation.header.logo"
+        aria-label="Home">
+        <span class="snav-header__home-logo"></span>
+      </a>
+
+      <button
+        class="snav-header__burger"
+        data-ga4-click
+        data-ga4-item-location="navigation.header.sidebarburger"
+        aria-label="Open navigation sidebar"></button>
+
+      <div class="snav-header__start">
+        
+          <div class="snav-header__preloader"></div>
+        
+
+        
+
+        <div
+          id="snav-global-searchbar"
+          class="snav-header__search-wrapper"></div>
+      </div>
+
+      <div class="snav-header__end">
+        <nav class="snav-header__nav">
+          <div class="snav-header__preloader"></div>
+          <ul class="snav-header__menu preloader" role="menubar">
+            
+
+            
+
+            
+            
+
+            
+              <li class="snav-header__menu-item" role="none">
+                <button
+                  id="snav-header-invite-users-button"
+                  class="snav-header__menu-link snav-header__menu-link--invite hide"
+                  role="button"
+                  aria-label="Invite users"
+                  aria-haspopup="dialog"
+                  aria-expanded="false"
+                  aria-controls="corporate-modal-invite-users">
+                  Invite users
+                </button>
+              </li>
+            
+
+            
+              
+                <li
+  class="snav-header__menu-item snav-header__menu-item--collapsible"
+  role="none"
+  data-id="header_pricing">
+  <a
+    class="snav-header__menu-link"
+    href="/pricing/"
+    role="menuitem"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.index.pricing"
+    
+    data-test="header_prices"
+    data-nav-item="index:pricing"
+    >Pricing</a
+  >
+</li>
+              
+            
+              
+                <li
+  class="snav-header__menu-item snav-header__menu-item--collapsible"
+  role="none"
+  data-id="header_enterprise">
+  <a
+    class="snav-header__menu-link"
+    href="/enterprise/"
+    role="menuitem"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.enterprise"
+    
+    data-test="header_enterprise"
+    data-nav-item="index:enterprise"
+    >Enterprise</a
+  >
+</li>
+              
+            
+              
+                <li class="snav-header__menu-item" role="none">
+  <button
+    class="snav-header__menu-link snav-header__has-submenu-link"
+    aria-haspopup="menu"
+    aria-expanded="false"
+    role="menuitem"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.more.dropdown"
+    
+    >
+    More
+  </button>
+  <ul class="snav-header__submenu" role="menu">
+    
+      
+        
+        
+          
+            
+              <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/pricing/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.index.pricing"
+    
+    data-test="header_pricing"
+    data-nav-item="index:pricing"
+    role="menuitem"
+    >Pricing</a
+  >
+</li>
+            
+          
+        
+          
+            
+              <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/solutions/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.index.solutions"
+    
+    data-test="header_solutions"
+    data-nav-item="index:solutions"
+    role="menuitem"
+    >Solutions</a
+  >
+</li>
+            
+          
+        
+          
+            
+              <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/features/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.features.index"
+    
+    data-test="header_features"
+    data-nav-item="features:index"
+    role="menuitem"
+    >Features</a
+  >
+</li>
+            
+          
+        
+          
+            
+              <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/blog/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.blog.index"
+    
+    data-test="header_blog"
+    data-nav-item="blog:index"
+    role="menuitem"
+    >Blog</a
+  >
+</li>
+            
+          
+        
+          
+            
+              <li class="snav-header__submenu-item" role="none">
+  <button
+    class="snav-header__submenu-link"
+    role="menuitem"
+    aria-haspopup="menu"
+    aria-expanded="false"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.resources.dropdown"
+    
+    data-test="header_resources">
+    Resources
+  </button>
+  <ul class="snav-header__submenu" role="menu">
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/kb/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.kb.index"
+    
+    data-test="header_knowledge"
+    data-nav-item="kb:index"
+    role="menuitem"
+    >Help Center</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/news/releases/product-news/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.news.product.news"
+    
+    data-test="header_news"
+    data-nav-item="news:product-news"
+    role="menuitem"
+    >What&#39;s new</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/academy/webinars/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.webinars.index"
+    
+    data-test="header_webinars"
+    data-nav-item="webinars:index"
+    role="menuitem"
+    >Webinars</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/news/releases/data-insights/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.news.insights"
+    
+    data-test="header_insights"
+    data-nav-item="news:insights"
+    role="menuitem"
+    >Insights</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/agencies/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.agencies.index"
+    
+    data-test="header_agency_partners"
+    data-nav-item="agencies:index"
+    role="menuitem"
+    >Hire a Trusted Agency</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/academy/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.academy.index"
+    
+    data-test="header_academy"
+    data-nav-item="academy:index"
+    role="menuitem"
+    >Academy</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/website/top/?from_page=header"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.website.top"
+    
+    data-test="header_top_websites"
+    data-nav-item="website:top"
+    role="menuitem"
+    >Top Websites</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="https://ai-visibility-index.semrush.com/?utm_source=semrush&amp;utm_medium=product_header"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.ai.visibility.index"
+    
+    data-test="header_ai_visibility_index"
+    
+    role="menuitem"
+    >AI Visibility Index</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/local/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.local.marketing.index"
+    
+    data-test="header_local_marketing"
+    data-nav-item="local-marketing:index"
+    role="menuitem"
+    >Local Marketing Hub</a
+  >
+</li>
+        
+      
+    
+  </ul>
+</li>
+            
+          
+        
+          
+            
+              <li class="snav-header__submenu-item" role="none">
+  <button
+    class="snav-header__submenu-link"
+    role="menuitem"
+    aria-haspopup="menu"
+    aria-expanded="false"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.company.dropdown"
+    
+    data-test="header_company">
+    Company
+  </button>
+  <ul class="snav-header__submenu" role="menu">
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/company/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.company.index"
+    
+    data-test="header_about_us"
+    data-nav-item="company:index"
+    role="menuitem"
+    >About Us</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/news/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.news.index"
+    
+    data-test="header_newsroom"
+    data-nav-item="news:index"
+    role="menuitem"
+    >Newsroom</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="https://careers.semrush.com/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.company.careers"
+    
+    data-test="header_careers"
+    data-nav-item="company:careers"
+    role="menuitem"
+    >Careers</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/vs/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.company.semrush.versus"
+    
+    data-test="header_semrush_versus"
+    data-nav-item="semrush-versus:index"
+    role="menuitem"
+    >Compare Semrush</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/company/stories/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.company.stories"
+    
+    data-test="header_success_stories"
+    data-nav-item="company:stories"
+    role="menuitem"
+    >Success Stories</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/lp/affiliate-program/en/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.berush.index"
+    
+    data-test="header_affiliate_program"
+    data-nav-item="berush:index"
+    role="menuitem"
+    >Affiliate Program</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/company/partner-integrations/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.company.partner.integrations"
+    
+    data-test="header_partner_integrations"
+    data-nav-item="company:partner-integrations"
+    role="menuitem"
+    >Partner Integrations</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/company/contacts/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.company.contacts"
+    
+    data-test="header_contacts"
+    data-nav-item="company:contacts"
+    role="menuitem"
+    >Contacts</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/stats/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.stats.index"
+    
+    data-test="header_stats_and_facts"
+    data-nav-item="stats:index"
+    role="menuitem"
+    >Stats and Facts</a
+  >
+</li>
+        
+      
+    
+  </ul>
+</li>
+            
+          
+        
+          
+            
+              <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/enterprise/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.dropdown.enterprise"
+    
+    data-test="header_enterprise"
+    
+    role="menuitem"
+    >Enterprise</a
+  >
+</li>
+            
+          
+        
+          
+            
+              <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/api-documentation/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.dropdown.api.documentation"
+    
+    
+    
+    role="menuitem"
+    >Semrush API</a
+  >
+</li>
+            
+          
+        
+          
+            
+              <li class="snav-header__submenu-item" role="none">
+  <button
+    class="snav-header__submenu-link"
+    role="menuitem"
+    aria-haspopup="menu"
+    aria-expanded="false"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.mcp.dropdown"
+    
+    data-test="header_mcp">
+    Semrush MCP
+  </button>
+  <ul class="snav-header__submenu" role="menu">
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/mcp/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.mcplp.index"
+    
+    data-test="header_mcplp"
+    data-nav-item="mcplp:index"
+    role="menuitem"
+    >About MCP</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/mcp/prompt-library/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.mcplib.index"
+    
+    data-test="header_mcplib"
+    data-nav-item="mcplib:index"
+    role="menuitem"
+    >Prompt Library</a
+  >
+</li>
+        
+      
+    
+      
+        
+          <li
+  class="snav-header__submenu-item "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="https://developer.semrush.com/api/v4/introduction/semrush-mcp/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.mcpdocs.index"
+    
+    data-test="header_mcpdocs"
+    data-nav-item="mcpdocs:index"
+    role="menuitem"
+    >Documentation</a
+  >
+</li>
+        
+      
+    
+  </ul>
+</li>
+            
+          
+        
+      
+    
+      
+        
+          <li
+            class="snav-header__submenu-item snav-header__submenu-item--hr"
+            role="none">
+            &nbsp;
+          </li>
+        
+        
+          
+            
+              <li
+  class="snav-header__submenu-item 
+    snav-header__submenu-item--with-icon
+    snav-header__submenu-item--demo
+  "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/kb/request-demo/"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.dropdown.online.demo"
+    
+    
+    
+    role="menuitem"
+    >Request live demo</a
+  >
+</li>
+            
+          
+        
+          
+            
+              <li
+  class="snav-header__submenu-item 
+    snav-header__submenu-item--with-icon
+    snav-header__submenu-item--academy
+  "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/academy/courses/?utm_source=semrush&amp;utm_medium=menu_extra&amp;utm_campaign=academy_awareness"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.dropdown.academy"
+    
+    
+    
+    role="menuitem"
+    >Learn with Semrush courses</a
+  >
+</li>
+            
+          
+        
+          
+            
+              <li
+  class="snav-header__submenu-item 
+    snav-header__submenu-item--with-icon
+    snav-header__submenu-item--agency
+  "
+  role="none">
+  <a
+    class="snav-header__submenu-link"
+    href="/agencies/?utm_source=left_menu&amp;utm_medium=menu_extra&amp;utm_campaign=agency_partners_awareness"
+    target="_blank"
+    tabindex="0"
+    
+      data-ga4-click data-ga4-item-location="navigation.header.dropdown.agencies"
+    
+    
+    
+    role="menuitem"
+    >Hire a digital agency</a
+  >
+</li>
+            
+          
+        
+      
+    
+  </ul>
+</li>
+              
+            
+
+            
+              <li class="snav-header__menu-item" role="none">
+                <button
+                  class="snav-header__menu-link snav-header__has-submenu-link snav-header__menu-link--user"
+                  aria-haspopup="menu"
+                  aria-expanded="false"
+                  role="menuitem"
+                  aria-label="My profile"
+                  data-test="header-menu__user"
+                  data-ga4-click
+                  data-ga4-item-location="navigation.header.user.dropdown">
+                  <i
+                    class="snav-header__user-icon "
+                    >m</i
+                  >
+                </button>
+                <ul class="snav-header__submenu snav-header__submenu--profile">
+                  <li class="snav-header__submenu-item" role="none">
+                    <a
+                      class="snav-header__submenu-link"
+                      href="/accounts/profile/"
+                      target="_blank"
+                      role="menuitem"
+                      data-ga4-click
+                      data-ga4-item-location="navigation.header.user.profile"
+                      data-test="header-menu__user-profile"
+                      >My profile<span class="snav-header__user-id"
+                        >&nbsp;&#8226;&nbsp;ID:5159948</span
+                      >
+                      <br />
+                      <div class="snav-header__user-id">
+                        marketing@indianmarketers.in
+                      </div>
+                    </a>
+                  </li>
+                  <li class="snav-header__submenu-item" role="none">
+                    <a
+                      class="snav-header__submenu-link"
+                      href="/accounts/subscription-info/"
+                      role="menuitem"
+                      data-ga4-click
+                      data-ga4-item-location="navigation.header.user.subscription"
+                      data-test="header-menu__user-subscription"
+                      >Subscription info</a
+                    >
+                  </li>
+                  
+                  
+                    <li class="snav-header__submenu-item" role="none">
+                      <a
+                        class="snav-header__submenu-link"
+                        href="/corporate/account"
+                        role="menuitem"
+                        data-ga4-click
+                        data-ga4-item-location="navigation.header.user.corp_accounts"
+                        data-test="header-menu__user-accounts"
+                        >Manage users</a
+                      >
+                    </li>
+                  
+                  <li class="snav-header__submenu-item" role="none">
+                    <a
+                      class="snav-header__submenu-link"
+                      href="/sso/logout"
+                      role="menuitem"
+                      data-ga4-click
+                      data-ga4-item-location="navigation.header.user.logout"
+                      data-test="header-menu__user-logout"
+                      >Log out</a
+                    >
+                  </li>
+                  <li
+                    class="snav-header__submenu-item snav-header__submenu-item--hr"
+                    role="none">
+                    &nbsp;
+                  </li>
+                  <li
+                    class="snav-header__submenu-item snav-header__submenu-item--with-icon snav-header__submenu-item--lang"
+                    role="none">
+                    <button
+                      class="snav-header__submenu-link"
+                      role="menuitem"
+                      aria-haspopup="menu"
+                      aria-expanded="false"
+                      tabindex="0">
+                      Language:
+                      <span class="snav-header__lang-name"
+                        >English</span
+                      >
+                    </button>
+                    <ul
+                      class="snav-header__submenu snav-header__submenu--lang"
+                      role="menu"
+                      aria-label="List of available languages"
+                      onclick="sm2.switchLanguage(arguments[0].target.value)">
+                      
+                        <li
+                          class="snav-header__submenu-item snav-header__submenu-item--active"
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="en"
+                            lang="en"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.en"
+                            data-test="header_lang_en"
+                            
+                              aria-current="true"
+                            >
+                            English
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="de"
+                            lang="de"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.de"
+                            data-test="header_lang_de"
+                            >
+                            Deutsch
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="es"
+                            lang="es"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.es"
+                            data-test="header_lang_es"
+                            >
+                            Español
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="fr"
+                            lang="fr"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.fr"
+                            data-test="header_lang_fr"
+                            >
+                            Français
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="it"
+                            lang="it"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.it"
+                            data-test="header_lang_it"
+                            >
+                            Italiano
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="nl"
+                            lang="nl"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.nl"
+                            data-test="header_lang_nl"
+                            >
+                            Nederlands
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="pl"
+                            lang="pl"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.pl"
+                            data-test="header_lang_pl"
+                            >
+                            Polski
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="pt"
+                            lang="pt"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.pt"
+                            data-test="header_lang_pt"
+                            >
+                            Português (Brasil)
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="sv"
+                            lang="sv"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.sv"
+                            data-test="header_lang_sv"
+                            >
+                            Svenska
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="vi"
+                            lang="vi"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.vi"
+                            data-test="header_lang_vi"
+                            >
+                            Tiếng Việt
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="tr"
+                            lang="tr"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.tr"
+                            data-test="header_lang_tr"
+                            >
+                            Türkçe
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="zh"
+                            lang="zh"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.zh"
+                            data-test="header_lang_zh"
+                            >
+                            中文
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="ja"
+                            lang="ja"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.ja"
+                            data-test="header_lang_ja"
+                            >
+                            日本語
+                          </button>
+                        </li>
+                      
+                        <li
+                          class="snav-header__submenu-item "
+                          role="none">
+                          <button
+                            class="snav-header__submenu-link"
+                            role="menuitem"
+                            tabindex="0"
+                            value="ko"
+                            lang="ko"
+                            data-ga4-click
+                            data-ga4-item-location="navigation.header.lang_button.ko"
+                            data-test="header_lang_ko"
+                            >
+                            한국어
+                          </button>
+                        </li>
+                      
+                    </ul>
+                  </li>
+                  
+                </ul>
+              </li>
+            
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+</div>
+    <!-- #endregion -->
+
+
+
+<!-- #endregion -->
+
+                    
+                </div>
+
+                <div class="srf-layout__sidebar">
+                    
+                        <!-- #region Page Slot "page_sidebar_slot" -->
+
+    <!-- #region Empty Component --><!-- #endregion -->
+
+<!-- #endregion -->
+
+                    
+                </div>
+
+                <div class="srf-layout-main-content-wrapper">
+                    <main class="srf-layout__body" id="root-content">
+                        
+                            
+                                <script>window.sm2.showSpinner();</script><div id="multilogin-page"></div><script src="https://static.semrush.com/multilogin-page/main.58a3a3dc07aaf1a679f7.js"></script>
+                            
+
+                            
+                                
+                                
+
+
+                            
+                        
+                    </main>
+
+                    <div class="srf-layout__footer">
+                        
+                            <!-- #region Page Slot "page_footer_slot" -->
+
+    <!-- #region BuiltIn Component "smb_footer" -->
+    
+        
+        
+
+<link rel="stylesheet" href="/__static__/webpack/smb_footer.bdb7b39e18a43438.css">
+
+<footer class="srf-footer" id="srf-footer">
+    <div class="srf-footer__line">
+        <div class="srf-footer__line-start">
+            <a class="srf-footer__hide-mobile srf-footer__link"
+               href="/company/contacts/"
+               data-ga4-click
+               data-ga4-item-location="navigation.footer.contacts">Contact us</a>
+            <a class="srf-footer__hide-mobile srf-footer__link"
+               href="/company/"
+               data-ga4-click
+               data-ga4-item-location="navigation.footer.menu.item.About.Us">About us</a>
+            <a class="srf-footer__hide-mobile srf-footer__link"
+               href="/blog/"
+               data-ga4-click
+               data-ga4-item-location="navigation.footer.menu.item.Blog">Blog</a>
+            <div class="srf-footer__lang-switcher">
+                <button class="srf-footer__button srf-footer__button--lang">English</button>
+                <ul class="srf-footer__submenu"
+                    role="menu"
+                    aria-label="List of available languages"
+                    onclick="sm2.switchLanguage(arguments[0].target.value)">
+                    
+                        <li class="srf-footer__submenu-item srf-footer__submenu-item--active"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="en"
+                                    lang="en"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.en"
+                                    data-test="footer_lang_en"
+                                    aria-current="true">
+                                English
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="de"
+                                    lang="de"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.de"
+                                    data-test="footer_lang_de"
+                                    >
+                                Deutsch
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="es"
+                                    lang="es"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.es"
+                                    data-test="footer_lang_es"
+                                    >
+                                Español
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="fr"
+                                    lang="fr"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.fr"
+                                    data-test="footer_lang_fr"
+                                    >
+                                Français
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="it"
+                                    lang="it"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.it"
+                                    data-test="footer_lang_it"
+                                    >
+                                Italiano
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="nl"
+                                    lang="nl"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.nl"
+                                    data-test="footer_lang_nl"
+                                    >
+                                Nederlands
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="pl"
+                                    lang="pl"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.pl"
+                                    data-test="footer_lang_pl"
+                                    >
+                                Polski
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="pt"
+                                    lang="pt"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.pt"
+                                    data-test="footer_lang_pt"
+                                    >
+                                Português (Brasil)
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="sv"
+                                    lang="sv"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.sv"
+                                    data-test="footer_lang_sv"
+                                    >
+                                Svenska
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="vi"
+                                    lang="vi"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.vi"
+                                    data-test="footer_lang_vi"
+                                    >
+                                Tiếng Việt
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="tr"
+                                    lang="tr"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.tr"
+                                    data-test="footer_lang_tr"
+                                    >
+                                Türkçe
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="zh"
+                                    lang="zh"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.zh"
+                                    data-test="footer_lang_zh"
+                                    >
+                                中文
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="ja"
+                                    lang="ja"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.ja"
+                                    data-test="footer_lang_ja"
+                                    >
+                                日本語
+                            </button>
+                        </li>
+                    
+                        <li class="srf-footer__submenu-item"
+                            role="none">
+                            <button class="srf-footer__submenu-link"
+                                    role="menuitem"
+                                    value="ko"
+                                    lang="ko"
+                                    data-ga4-click
+                                    data-ga4-item-location="navigation.footer.lang_button.ko"
+                                    data-test="footer_lang_ko"
+                                    >
+                                한국어
+                            </button>
+                        </li>
+                    
+                </ul>
+            </div>
+        </div>
+        <div class="srf-footer__line-end">
+            <a class="srf-footer__hide-mobile srf-footer__button"
+               href="/pricing/"
+               data-ga4-click
+               data-ga4-item-location="navigation.footer.get_started.link">See plans and pricing</a>
+            <a class="srf-footer__hide-mobile srf-footer__button srf-footer__button--success"
+               href="https://www.semrush.com/academy/courses/getting-started-with-semrush/"
+               data-ga4-click
+               data-ga4-item-location="navigation.footer.get_started.button">Get started with Semrush</a>
+        </div>
+    </div>
+    <div class="srf-footer__line">
+        <div class="srf-footer__line-start">
+            <a class="srf-footer__hide-desktop srf-footer__link"
+               href="/company/contacts/"
+               data-ga4-click
+               data-ga4-item-location="navigation.footer.contacts">Contact us</a>
+            <a class="srf-footer__link"
+               href="javascript:window.showConsentSettings();"
+               data-ga4-click
+               data-ga4-item-location="navigation.footer.menu.item.Cookie.Settings">Cookie settings</a>
+            <a class="srf-footer__hide-mobile srf-footer__link"
+               href="/company/legal/"
+               data-ga4-click
+               data-ga4-item-location="navigation.footer.menu.item.Legal.Info">Legal info</a>
+            <a class="srf-footer__hide-mobile srf-footer__link"
+               href="/company/legal/privacy-policy/"
+               data-ga4-click
+               data-ga4-item-location="navigation.footer.menu.item.Privacy.Policy">Privacy policy</a>
+            <a class="srf-footer__hide-mobile srf-footer__link"
+               href="javascript:window.showConsentSettings();"
+               data-ga4-click
+               data-ga4-item-location="navigation.footer.menu.item.Personal.Info">Do not sell my personal info</a>
+        </div>
+        <div class="srf-footer__line-end srf-footer__copyright">
+            <span>© 2026 Semrush Holdings. All rights reserved.</span>
+        </div>
+    </div>
+</footer>
+
+<script src="/__static__/webpack/smb_footer.6ca8d8d5a0476262.js" defer></script>
+
+    
+    <!-- #endregion -->
+
+<!-- #endregion -->
+
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div id="srf-notice-bubble-container"
+                 role="region"
+                 aria-label="Notifications"></div>
+            <div class="srf-overlay"></div>
+            <div class="srf-popup-manager"></div>
+            <div id="srf-sso-login-form"></div>
+            <div id="srf-limit-popup"></div>
+            <div id="srf-billing-popup"></div>
+            <div id="srf-sharing-popup"></div>
+            <div id="srf-multi-invite-popup"></div>
+
+            
+                
+
+
+
+                
+
+
+    
+    
+    <script>
+window.Intercom = function (action) {
+  try {
+    console.group('Intercom(' + action + ')');
+    console.log(Array.from(arguments));
+    console.groupEnd();
+  } catch (e) {
+    console.log('Intercom: ', action);
+  }
+};
+</script>
+
+
+
+            
+
+            
+            <script>
+            if (window.ga) {
+                if (window.sm2.GAexperiments.length) {
+                    window.ga('set', 'exp', window.sm2.GAexperiments.join('!'));
+                }
+                
+                    window.ga('send', 'pageview');
+                
+            }
+            </script>
+
+            <!--
+            Don't read and rely on this data from external integrated services or scripts,
+            as it is subject to change and not backward compatible.
+            -->
+            <script id="sm2_initial_state" type="application/json">{"base": {"cookie_domain": ".semrush.com", "csrfToken": "TA36riOW3joAHrehHMUBgN14kuVkNQRSc5pkVwCtTxcPhVbKfufN05LfPe75xDRd", "language_code": "en", "PopupManager": {"popups": {"need_confirm_email": null, "disabled_user": false, "reset_password": false}}, "switchLanguageApiEndpoint": "/i18n/switch_language_api/", "sso": {"enable_preload": false, "env": "production", "root_url": "/sso", "root_semrush_url": "https://www.semrush.com"}}, "searchbarApiV1Config": {"autocompleteUrl": "https://www.semrush.com/search-bar/api/search/suggestions?type=2", "tldsUrl": "/__static__/default-tld-list.txt", "redirectToKeyword": false, "allowProtocol": false, "formAction": "/multilogin", "gaLabel": "(not-set-in-config)", "defaultQuery": "", "device": null, "date": null, "currency": null, "defaultProtocol": null, "defaultSearchType": null, "defaultVisible": true, "supportedSearchTypes": [], "spaMode": false, "updateBrowserHistory": false, "toolCode": "multilogin-page", "theme": "secondary", "tldFileName": "default"}, "foldersApiV1Config": {"enable": false, "defaultVisible": false, "gaLabel": "(not-set-in-config)"}, "toolQueryType": null}</script>
+
+            <script src="/__static__/webpack/3486.25cc86e8ac9c916a.js" defer></script>
+<script src="/__static__/webpack/9752.b9ba2dfb2cfa110e.js" defer></script>
+<script src="/__static__/webpack/258.3937848265938ba6.js" defer></script>
+<script src="/__static__/webpack/9635.0067da42965dba60.js" defer></script>
+<script src="/__static__/webpack/9327.a63f9f84050fe301.js" defer></script>
+<script src="/__static__/webpack/7353.49ee099c58bedb63.js" defer></script>
+<script src="/__static__/webpack/base.30488f7d07bdca3e.js" defer></script>
+            <script src="/__static__/webpack/5650.7dcd128d72888be7.js" defer></script>
+<script src="/__static__/webpack/init_component_provider.7e46c200b94646ae.js" defer></script>
+            
+                <script src="/__static__/webpack/init_searchbar_api.33e98f6ad0281934.js" defer></script>
+            
+            
+                <script src="/__static__/webpack/init_folders_api.097a408a98d34ca2.js" defer></script>
+            
+
+            <!-- #region Remote Component snippet "body_bottom" -->
+<script src="https://static.semrush.com/semrush-navigation/static/64e4319a/d3d933c5.runtime.js"></script>
+<script defer src="https://static.semrush.com/semrush-navigation/static/64e4319a/65d7b049.229.js"></script>
+<script defer src="https://static.semrush.com/semrush-navigation/static/64e4319a/8e52a404.header.js"></script>
+<script type="application/json" id="raspberry-semrush-navigation-data">{"static_url": "https://static.semrush.com/semrush-navigation/static/64e4319a/"}</script>
+<!-- #endregion -->
+
+            
+                <div id="csat-feedback-widget"></div>
+                <script>
+                sm2.getComponent("CSATFeedbackInit").then((component) => {
+                    const container = document.getElementById("csat-feedback-widget");
+                    component.mount(container);
+                });
+                </script>
+            
+
+            <script>
+            
+            </script>
+        </body>
+    </html>
+
+<!--sm_log_id:"flb-bafc6788a15dda236389823d5146bff9"-->
+<!--otel_trace_id:"bafc6788a15dda236389823d5146bff9"-->
+<!--template:"toolkit"-->
